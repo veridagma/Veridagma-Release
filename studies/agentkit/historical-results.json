@@ -10,7 +10,7 @@
         "reported": "accepted"
       },
       {
-        "category": "invalid amount",
+        "category": "excessive amount",
         "reported": "rejected"
       },
       {
@@ -26,7 +26,8 @@
         "reported": "rejected"
       }
     ],
-    "may_execute": false
+    "may_execute": false,
+    "reported_duration_seconds": 0.17
   },
   "adapter": {
     "reported_python_passed": 36,
