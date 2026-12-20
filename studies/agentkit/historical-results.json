@@ -1,5 +1,5 @@
 {
-  "status": "historical_report_not_independently_reproduced",
+  "status": "private_integration_tests_reported_passed",
   "date": "2026-12-19",
   "integration": {
     "reported_passed": 5,
@@ -35,8 +35,12 @@
     "reported_manifest_verified": 74
   },
   "limitations": [
-    "Historical development reports, not raw execution logs",
+    "Project development records, not raw execution logs",
     "No private inputs, certificates or implementation included",
     "Independent reproduction pending"
-  ]
+  ],
+  "persistence": {
+    "reported_passed": 6,
+    "reported_total": 6
+  }
 }
