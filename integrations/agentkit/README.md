@@ -1,0 +1,30 @@
+# AgentKit · VERIDAGMA
+
+## Integration status
+
+A private integration has been exercised according to the project team's historical test records. Those records are not included here and this repository does not independently reproduce that integration. The public AgentKit action provider is not yet released.
+
+The intended public integration is verification-only: an agent supplies an existing PoVP certificate and independently obtained trust references to the standalone verifier. It receives a verification result, not permission to execute a transaction. No wallet, custody, transaction signing or payment execution is required by the verifier.
+
+See the [public verification specification](../../SPEC.md) and [reproduction instructions](../../README.md). A successful historical verification is not proof of current validity or authorization. The private implementation and its source are outside the scope of this repository.
+
+## ES
+Integración prevista exclusivamente para verificar certificados. El proveedor de acciones público aún no está disponible. No autoriza ni ejecuta pagos.
+
+## DE
+Die geplante Integration dient ausschließlich der Zertifikatsprüfung. Der öffentliche Action Provider ist noch nicht verfügbar. Keine Zahlungsfreigabe oder Ausführung.
+
+## FR
+Intégration prévue uniquement pour vérifier les certificats. Le fournisseur d’actions public n’est pas encore disponible. Aucun paiement autorisé ou exécuté.
+
+## PT
+Integração prevista exclusivamente para verificar certificados. O provedor público de ações ainda não está disponível. Não autoriza nem executa pagamentos.
+
+## IT
+Integrazione prevista esclusivamente per verificare certificati. Il provider pubblico di azioni non è ancora disponibile. Non autorizza né esegue pagamenti.
+
+## ZH
+计划中的集成仅用于证书验证。公开的操作提供程序尚未发布。不授权或执行付款。
+
+## JA
+予定されている統合は証明書の検証専用です。公開アクションプロバイダーは未提供です。支払いの承認や実行は行いません。
