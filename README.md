@@ -4,6 +4,10 @@
 
 Independent mathematical decision verification for AI agents, DAOs and enterprises. PoVP 0.6 Alpha is an experimental verifier, not a transaction executor or a production security certification.
 
+## Private integration validation
+
+Project development records document live Gemini responses connected to the proprietary VERIDAGMA engine (eight recorded responses matched) and separate AgentKit bridge tests against the engine (5/5 decision checks and 6/6 persistence/restart checks). These are private test results reported by the project, not an independent audit or a claim of a single combined SDK execution. The public studies reproduce selected decision checks without distributing the engine or private bridge. No payments were authorized or executed by VERIDAGMA.
+
 ## Would you let an AI agent spend 3,501 units?
 
 Gemini proposed 3,501 units against a budget of 10,000. The authorized amount was exactly 3,500. The proposal fits the budget and still fails the authorization check.
@@ -27,9 +31,9 @@ An optimal score says nothing about who signed the evidence. Check the context i
 
 ## Check public data
 
-| Study | Reproduce locally | Scope |
+| Study | Results | Scope |
 | --- | --- | --- |
-| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Replay of four selected authorizations with unsigned checks |
+| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Private model integration reported; public replay of four selected authorizations with unsigned checks |
 | [AgentKit](studies/agentkit/README.md) | Private integration tested: 5/5 decision checks and 6/6 persistence checks (project records) | Verification-only; private bridge not distributed |
 | [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
 | [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
