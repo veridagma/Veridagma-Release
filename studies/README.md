@@ -1,4 +1,4 @@
-# Three reproducible studies
+# Studies and historical integration reports
 
 Run from the repository root with Python 3.11+ and Node 22+. All four commands work offline. The first pair replays the [Gemini allocation study](gemini/README.md). The second pair checks the public data below. The Python check uses the standard library and the bundled verifier. Node reads the same unsigned report and tests a deliberately altered score.
 
@@ -42,3 +42,7 @@ The CSV transcribes the 57 passing rows in the [Inspex dashboard](https://docs.g
 To reconstruct the CSV, obtain the results by license from the [FCC Auction 107 public data](https://auctiondata.fcc.gov/public/projects/auction107). Keep the original row order and select `license`, `gross_license_price` and `net_license_price`. Rename the last two fields to `gross_usd` and `net_usd`. The source CSV used here has SHA-256 `83cc9c3da93fcd43246fa2d7aacb37a53a78be50e7e7b10e34f725bf73599777`.
 
 This is an arithmetic reconciliation. It does not replay the bidding rounds or certify auction optimality. Neither study implies endorsement. File hashes check consistency with a trusted copy. They cannot authenticate the original sources.
+
+## AgentKit · Verification-only integration
+
+Read the [historical study](agentkit/README.md), [reported results](agentkit/historical-results.json) and [multilingual summary](agentkit/SUMMARY.i18n.md). This report is separate from the three offline reproducible studies above. No proprietary engine or private bridge is distributed.

@@ -96,6 +96,10 @@ specification/LICENSE.md
 specification/PoVP-v1.md
 specification/PoVP-v2.md
 specification/README.md
+integrations/agentkit/README.md
+studies/agentkit/README.md
+studies/agentkit/SUMMARY.i18n.md
+studies/agentkit/historical-results.json
 studies/README.md
 studies/check.mjs
 studies/check.py

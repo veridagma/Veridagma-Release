@@ -30,6 +30,7 @@ An optimal score says nothing about who signed the evidence. Check the context i
 | Study | Reproduce locally | Scope |
 | --- | --- | --- |
 | [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Replay of four selected authorizations with unsigned checks |
+| [AgentKit](studies/agentkit/README.md) | Historical integration: 5 reported checks | Verification-only integration; historical results, not an offline replay |
 | [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
 | [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
 

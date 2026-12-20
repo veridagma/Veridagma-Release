@@ -1,0 +1,42 @@
+{
+  "status": "historical_report_not_independently_reproduced",
+  "date": "2026-12-19",
+  "integration": {
+    "reported_passed": 5,
+    "reported_total": 5,
+    "cases": [
+      {
+        "category": "feasible decision",
+        "reported": "accepted"
+      },
+      {
+        "category": "excessive amount",
+        "reported": "rejected"
+      },
+      {
+        "category": "invalid policy",
+        "reported": "rejected"
+      },
+      {
+        "category": "invalid agent",
+        "reported": "rejected"
+      },
+      {
+        "category": "invalid recipient",
+        "reported": "rejected"
+      }
+    ],
+    "may_execute": false,
+    "reported_duration_seconds": 0.17
+  },
+  "adapter": {
+    "reported_python_passed": 36,
+    "reported_typescript_passed": 11,
+    "reported_manifest_verified": 74
+  },
+  "limitations": [
+    "Historical development reports, not raw execution logs",
+    "No private inputs, certificates or implementation included",
+    "Independent reproduction pending"
+  ]
+}
