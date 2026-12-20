@@ -6,7 +6,7 @@ A private integration has been exercised according to the project team's histori
 
 The intended public integration is verification-only: an agent supplies an existing PoVP certificate and independently obtained trust references to the standalone verifier. It receives a verification result, not permission to execute a transaction. No wallet, custody, transaction signing or payment execution is required by the verifier.
 
-See the [public verification specification](../../SPEC.md) and [reproduction instructions](../../README.md). A successful historical verification is not proof of current validity or authorization. The private implementation and its source are outside the scope of this repository.
+See the [public verification specification](../../specification/README.md) and [reproduction instructions](../../README.md). A successful historical verification is not proof of current validity or authorization. The private implementation and its source are outside the scope of this repository.
 
 ## ES
 Integración prevista exclusivamente para verificar certificados. El proveedor de acciones público aún no está disponible. No autoriza ni ejecuta pagos.
