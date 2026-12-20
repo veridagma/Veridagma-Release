@@ -1,0 +1,1 @@
+{"proof":{"denominator":1,"kind":"dual","numerators":[1]},"request":{"decision_id":"dual","policy_sha256":"92e3421549e69e92d63468d3d64705a78f70aca39d6dd8b651dd5f0b12e7a322","quantities":[1,0,0],"schema":"veridagma-povp-request-v2"},"schema":"veridagma-povp-assessment-v2","summary":{"eligible":true,"gap":0,"status":"OPTIMAL","upper_bound":1,"value":1,"violations":[]}}

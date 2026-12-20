@@ -1,0 +1,38 @@
+name: Release candidate validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Update selected Ubuntu system libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get -o APT::Update::Error-Mode=any update -qq
+          sudo apt-get install -y --only-upgrade libc6 libssl3t64 openssl libexpat1 zlib1g libffi8
+          dpkg-query -W libc6 libssl3t64 openssl libexpat1 zlib1g libffi8
+          apt-cache policy libc6 libssl3t64 openssl libexpat1 zlib1g libffi8
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c # v6.0.0
+        with:
+          python-version: '3.13.18'
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: '22.24.0'
+          package-manager-cache: false
+      - name: Check manifest and reachable history
+        run: |
+          set -euo pipefail
+          git fsck --full --no-reflogs
+          python release-controls/check_tree.py
+      - name: Validate exact runtime, dependencies and proofs
+        run: bash validate-updated-linux.sh

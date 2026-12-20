@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.env
+*.pem
+*.key
+.env.*
+*.p12
+*.pfx
+*.log
+*.egg-info/
+build/
+trust-tests/results.json

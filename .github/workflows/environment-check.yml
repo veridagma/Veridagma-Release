@@ -1,0 +1,29 @@
+name: Runtime environment check
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  environment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Runtime inventory
+        run: |
+          cat /etc/os-release
+          python3 --version
+          node --version
+          openssl version
+          python3 -c "import ssl; print(ssl.OPENSSL_VERSION)"
+          node -p "JSON.stringify(process.versions)"
+
+      - name: System libraries
+        run: |
+          dpkg-query -W libc6 libssl3t64 zlib1g libexpat1 libffi8
+
+      - name: Available updates
+        run: |
+          sudo apt-get update -qq
+          apt-cache policy libc6 libssl3t64 zlib1g libexpat1 libffi8

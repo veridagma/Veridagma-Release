@@ -1,0 +1,20 @@
+{
+  "name": "veridagma-verifier-ts-candidate",
+  "version": "0.6.0-alpha.1",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node tests/test.mjs",
+    "build:browser": "tsc -p tsconfig.json && node build-browser.mjs",
+    "test:compression": "node tests/compression-compare.mjs",
+    "test:worker": "node tests/bundled-worker-test.mjs",
+    "test:ui": "node tests/ui-controller-test.mjs",
+    "test:ui:en": "node tests/ui-controller-en-test.mjs",
+    "test:ui:i18n": "node tests/ui-controller-i18n-test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

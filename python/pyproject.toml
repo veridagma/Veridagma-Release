@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "veridagma-verifier"
+version = "0.6.0a1"
+description = "Offline PoVP v1/v2 verification preview"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["cryptography>=51.0.1"]
+[project.scripts]
+povp-verify = "povp.verify_cli:main"
+povp-verify-trust = "povp.trust_cli:main"
+[tool.setuptools.packages.find]
+include = ["povp*"]
