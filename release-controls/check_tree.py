@@ -24,10 +24,12 @@ APPROVED_PATHS = frozenset("""
 .github/workflows/validate.yml
 .gitignore
 BENCHMARKS.md
+EXTERNAL.md
 I18N-VALIDATION-REPORT.md
 LICENSE
 README.md
 RELEASE-CHECKLIST.md
+SCOPE.md
 SECURITY.md
 SHA256SUMS.txt
 THIRD-PARTY-NOTICES.md
@@ -94,6 +96,13 @@ specification/LICENSE.md
 specification/PoVP-v1.md
 specification/PoVP-v2.md
 specification/README.md
+studies/README.md
+studies/check.mjs
+studies/check.py
+studies/fcc107.csv
+studies/stip-policy.json
+studies/stip-report.json
+studies/stip.csv
 trust-tests/compare.mjs
 trust-tests/compare.py
 typescript/LICENSE

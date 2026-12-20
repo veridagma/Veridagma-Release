@@ -1,4 +1,4 @@
-# PoVP Key Registry v1 — experimental 0.4, private draft
+# PoVP Key Registry v1 — experimental 0.4, draft
 
 This optional current-verification profile adds a signed authorization list of keys to the existing envelope and decision pins. It changes no PoVP certificate, proof, canonicalization, or existing signature domain. It is not a production PKI, timestamping service, or financial authorization. The trust administrator is independent of the two certificate signing roles. No key generation or signing service is included in the verifier.
 

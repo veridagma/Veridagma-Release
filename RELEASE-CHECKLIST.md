@@ -1,8 +1,9 @@
-# Before publication
+# Verify a downloaded release
 
-- [ ] Import only the reviewed files into a fresh private repository with no prior history. Confirm the full SHA and all tracked files, including hidden workflow files.
-- [ ] Run release validation and offline browser CI on that commit. Review dependency and runtime checks, action references and resolved versions.
-- [ ] Confirm authorship, patent considerations, licenses, attribution and rights for each example.
-- [ ] Inspect branches, tags, reachable history, artifacts and logs. A heuristic scan cannot prove the absence of sensitive material.
-- [ ] Obtain explicit owner authorization before changing visibility. Confirm a working private vulnerability reporting channel before announcing.
-- [ ] Check the public links and offline download on mobile and desktop. Describe alpha limitations and demo trust clearly.
+1. Obtain the expected revision or archive digest from a trusted source. Record the revision you tested.
+2. Run `sha256sum -c SHA256SUMS.txt` at the root of the extracted archive. Every file should match. A manifest supplied in the same archive cannot authenticate its own origin.
+3. For a full Git checkout, run `python release-controls/check_tree.py`. This scans tracked paths and reachable history for common secret patterns. It cannot establish ownership or detect every secret.
+4. Follow [the test instructions](VALIDATION.md) and [the offline language checks](I18N-VALIDATION-REPORT.md).
+5. Run both [public data examples](studies/README.md). Check the scope of each result before relying on it.
+
+Keep sensitive findings out of public issues. See [the security policy](SECURITY.md).

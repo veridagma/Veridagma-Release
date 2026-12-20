@@ -3,7 +3,6 @@ Requires Playwright and Chromium. Uses in-memory about:blank content because man
 """
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-
 root = Path(__file__).resolve().parents[1]
 html = (root / 'verifier-offline.html').read_text(encoding='utf-8')
 with sync_playwright() as p:
@@ -15,15 +14,7 @@ with sync_playwright() as p:
             page.on('pageerror', lambda error: errors.append(str(error)))
             page.goto('about:blank')
             page.set_content(html, wait_until='load')
-            facts = page.evaluate('''() => ({
-                width: document.documentElement.scrollWidth,
-                innerWidth: window.innerWidth,
-                title: document.title,
-                originalWordmark: !!document.querySelector('.brand-word'),
-                localOnlyCsp: document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.content.includes("connect-src 'none'") === true,
-                secureContext: isSecureContext,
-                webCrypto: !!crypto.subtle
-            })''')
+            facts = page.evaluate('() => ({\n                width: document.documentElement.scrollWidth,\n                innerWidth: window.innerWidth,\n                title: document.title,\n                originalWordmark: !!document.querySelector(\'.brand-word\'),\n                localOnlyCsp: document.querySelector(\'meta[http-equiv="Content-Security-Policy"]\')?.content.includes("connect-src \'none\'") === true,\n                secureContext: isSecureContext,\n                webCrypto: !!crypto.subtle\n            })')
             assert facts['width'] <= facts['innerWidth'], facts
             assert facts['originalWordmark'], facts
             assert facts['localOnlyCsp'], facts

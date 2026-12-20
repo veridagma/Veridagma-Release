@@ -6,31 +6,13 @@ The mathematical engine is not modified here; this only drives the built HTML.
 from pathlib import Path
 import json, os, subprocess, sys
 from playwright.sync_api import sync_playwright, expect
-
 ROOT = Path(__file__).resolve().parents[1]
 EX = ROOT / 'examples'
 LANGS = ['en', 'es', 'de', 'fr', 'pt', 'it', 'zh', 'ja']
-LOCK = {
-    'en': ('OPTIMAL', 'FEASIBLE', 'veridagma-local-result.json', 'Evidence not verified'),
-    'es': ('ÓPTIMO', 'FACTIBLE', 'veridagma-resultado-local.json', 'Evidencia no verificada'),
-    'de': ('OPTIMAL', 'ZULÄSSIG', 'veridagma-ergebnis-lokal.json', 'Evidenz nicht verifiziert'),
-    'fr': ('OPTIMAL', 'RÉALISABLE', 'veridagma-resultat-local.json', 'Preuve non vérifiée'),
-    'pt': ('ÓTIMO', 'VIÁVEL', 'veridagma-resultado-local-pt.json', 'Evidência não verificada'),
-    'it': ('OTTIMALE', 'AMMISSIBILE', 'veridagma-risultato-locale.json', 'Evidenza non verificata'),
-    'zh': ('最优', '可行', 'veridagma-local-result-zh.json', '证据未通过验证'),
-    'ja': ('最適', '実行可能', 'veridagma-local-result-ja.json', '証拠は検証されませんでした'),
-}
+LOCK = {'en': ('OPTIMAL', 'FEASIBLE', 'veridagma-local-result.json', 'Evidence not verified'), 'es': ('ÓPTIMO', 'FACTIBLE', 'veridagma-resultado-local.json', 'Evidencia no verificada'), 'de': ('OPTIMAL', 'ZULÄSSIG', 'veridagma-ergebnis-lokal.json', 'Evidenz nicht verifiziert'), 'fr': ('OPTIMAL', 'RÉALISABLE', 'veridagma-resultat-local.json', 'Preuve non vérifiée'), 'pt': ('ÓTIMO', 'VIÁVEL', 'veridagma-resultado-local-pt.json', 'Evidência não verificada'), 'it': ('OTTIMALE', 'AMMISSIBILE', 'veridagma-risultato-locale.json', 'Evidenza non verificata'), 'zh': ('最优', '可行', 'veridagma-local-result-zh.json', '证据未通过验证'), 'ja': ('最適', '実行可能', 'veridagma-local-result-ja.json', '証拠は検証されませんでした')}
 
 def load_catalog():
-    raw = subprocess.check_output([
-        'node', '--input-type=module', '-e',
-        "import {catalog} from './i18n/messages.mjs';"
-        "import {attachEngine} from './i18n/engine.mjs';"
-        "attachEngine(catalog);"
-        "const pick={};"
-        "for (const [k,v] of Object.entries(catalog)) pick[k]={htmlLang:v.htmlLang,title:v.title,downloadName:v.downloadName,run:v.ui.run,foot2:v.ui.foot2,optimal:v.msg.optimal,feasible:v.msg.feasible,sigUnsigned:v.msg.sigUnsigned,ctxNo:v.msg.ctxNo,notVerified:v.msg.notVerified,revoked:(v.engine['Revoked key: ']||'')};"
-        "process.stdout.write(JSON.stringify(pick));"
-    ], cwd=ROOT)
+    raw = subprocess.check_output(['node', '--input-type=module', '-e', "import {catalog} from './i18n/messages.mjs';import {attachEngine} from './i18n/engine.mjs';attachEngine(catalog);const pick={};for (const [k,v] of Object.entries(catalog)) pick[k]={htmlLang:v.htmlLang,title:v.title,downloadName:v.downloadName,run:v.ui.run,foot2:v.ui.foot2,optimal:v.msg.optimal,feasible:v.msg.feasible,sigUnsigned:v.msg.sigUnsigned,ctxNo:v.msg.ctxNo,notVerified:v.msg.notVerified,revoked:(v.engine['Revoked key: ']||'')};process.stdout.write(JSON.stringify(pick));"], cwd=ROOT)
     data = json.loads(raw)
     for code, (optimal, feasible, name, not_verified) in LOCK.items():
         row = data[code]
@@ -39,46 +21,17 @@ def load_catalog():
         if 'Verify before you execute.' not in row['foot2']:
             raise SystemExit(f'slogan missing in {code}')
     return data
-
-FIXTURE_JS = r"""
-import {writeFileSync} from 'node:fs';
-import {readFileSync} from 'node:fs';
-import {generateKeyPairSync, sign} from 'node:crypto';
-import {parse, encode, canonical, digest, hash} from './dist/wire.js';
-const dir = process.argv[1];
-const key=()=>generateKeyPairSync('ed25519'), owner=key(), issuer=key(), root=key();
-const pk=k=>k.publicKey.export({format:'der',type:'spki'}).subarray(-32);
-const signObj=(o,k,domain)=>{delete o.signature; o.signature=sign(null, encode(domain+'\0'+canonical(o)), k.privateKey).toString('hex');};
-const now=BigInt(Math.floor(Date.now()/1000));
-const oid=await hash(pk(owner)), iid=await hash(pk(issuer)), rid=await hash(pk(root));
-const o=parse(readFileSync('examples/dual.povp'));
-const c=o.certificate, p=c.approval.policy;
-o.owner_public_key=pk(owner).toString('hex'); o.issuer_public_key=pk(issuer).toString('hex');
-c.issuer_key_id=iid; c.approval.owner_key_id=oid;
-p.valid_from=now-120n; p.valid_until=now+1200n; c.issued_at=now-30n; c.expires_at=now+600n;
-c.report.request.policy_sha256=await digest(p);
-signObj(c.approval, owner, 'VERIDAGMA-POVP-POLICY-V2');
-signObj(c, issuer, 'VERIDAGMA-POVP-CERTIFICATE-V2');
-const pins={schema:'veridagma-povp-trust-v1', owner_key_id:oid, issuer_key_id:iid, request_sha256:await digest(c.report.request)};
-const reg={schema:'veridagma-povp-key-registry-v1', registry_id:'browser-i18n', root_key_id:rid, sequence:2n, issued_at:now-5n, expires_at:now+600n, keys:[{key_id:oid,role:'owner',active_from:now-90n,revoked_at:null},{key_id:iid,role:'issuer',active_from:now-90n,revoked_at:now-5n}].sort((a,b)=>a.key_id.localeCompare(b.key_id))};
-const anchor={schema:'veridagma-povp-registry-anchor-v1', registry_id:'browser-i18n', root_public_key:pk(root).toString('hex'), sequence:2n, registry_sha256:''};
-signObj(reg, root, 'VERIDAGMA-POVP-KEY-REGISTRY-V1');
-anchor.registry_sha256=await digest(reg);
-writeFileSync(dir+'/cert.json', canonical(o));
-writeFileSync(dir+'/pins.json', canonical(pins));
-writeFileSync(dir+'/reg.json', canonical(reg));
-writeFileSync(dir+'/anchor.json', canonical(anchor));
-"""
+FIXTURE_JS = "\nimport {writeFileSync} from 'node:fs';\nimport {readFileSync} from 'node:fs';\nimport {generateKeyPairSync, sign} from 'node:crypto';\nimport {parse, encode, canonical, digest, hash} from './dist/wire.js';\nconst dir = process.argv[1];\nconst key=()=>generateKeyPairSync('ed25519'), owner=key(), issuer=key(), root=key();\nconst pk=k=>k.publicKey.export({format:'der',type:'spki'}).subarray(-32);\nconst signObj=(o,k,domain)=>{delete o.signature; o.signature=sign(null, encode(domain+'\\0'+canonical(o)), k.privateKey).toString('hex');};\nconst now=BigInt(Math.floor(Date.now()/1000));\nconst oid=await hash(pk(owner)), iid=await hash(pk(issuer)), rid=await hash(pk(root));\nconst o=parse(readFileSync('examples/dual.povp'));\nconst c=o.certificate, p=c.approval.policy;\no.owner_public_key=pk(owner).toString('hex'); o.issuer_public_key=pk(issuer).toString('hex');\nc.issuer_key_id=iid; c.approval.owner_key_id=oid;\np.valid_from=now-120n; p.valid_until=now+1200n; c.issued_at=now-30n; c.expires_at=now+600n;\nc.report.request.policy_sha256=await digest(p);\nsignObj(c.approval, owner, 'VERIDAGMA-POVP-POLICY-V2');\nsignObj(c, issuer, 'VERIDAGMA-POVP-CERTIFICATE-V2');\nconst pins={schema:'veridagma-povp-trust-v1', owner_key_id:oid, issuer_key_id:iid, request_sha256:await digest(c.report.request)};\nconst reg={schema:'veridagma-povp-key-registry-v1', registry_id:'browser-i18n', root_key_id:rid, sequence:2n, issued_at:now-5n, expires_at:now+600n, keys:[{key_id:oid,role:'owner',active_from:now-90n,revoked_at:null},{key_id:iid,role:'issuer',active_from:now-90n,revoked_at:now-5n}].sort((a,b)=>a.key_id.localeCompare(b.key_id))};\nconst anchor={schema:'veridagma-povp-registry-anchor-v1', registry_id:'browser-i18n', root_public_key:pk(root).toString('hex'), sequence:2n, registry_sha256:''};\nsignObj(reg, root, 'VERIDAGMA-POVP-KEY-REGISTRY-V1');\nanchor.registry_sha256=await digest(reg);\nwriteFileSync(dir+'/cert.json', canonical(o));\nwriteFileSync(dir+'/pins.json', canonical(pins));\nwriteFileSync(dir+'/reg.json', canonical(reg));\nwriteFileSync(dir+'/anchor.json', canonical(anchor));\n"
 
 def write_revoked(dest: Path):
     dest.mkdir(parents=True, exist_ok=True)
     subprocess.check_call(['node', '--input-type=module', '-e', FIXTURE_JS, str(dest)], cwd=ROOT)
 
 def watch(page):
-    errors, remote = [], []
+    errors, remote = ([], [])
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.on('request', lambda r: remote.append(r.url) if r.url.startswith(('http://', 'https://')) else None)
-    return errors, remote
+    return (errors, remote)
 
 def assert_clean(errors, remote, label):
     if errors or remote:
@@ -199,13 +152,12 @@ def main():
                 errors, remote = watch(page)
                 english_file(page)
                 language_sweep(page, catalog, revoked)
-                assert_clean(errors, remote, name+' sweep')
+                assert_clean(errors, remote, name + ' sweep')
                 ctx.close()
             finally:
                 browser.close()
             print('PASS', 'browser', name, flush=True)
     print('PASS browser-i18n', ','.join(names), flush=True)
-
 if __name__ == '__main__':
     try:
         main()

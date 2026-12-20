@@ -4,6 +4,33 @@
 
 Independent mathematical decision verification for AI agents, DAOs and enterprises. PoVP 0.6 Alpha is an experimental verifier, not a transaction executor or a production security certification.
 
+## Try a decision in one minute
+
+[Open the English verifier](typescript/verifier-offline-en.html) or [use Spanish](typescript/verifier-offline.html) **after downloading and extracting the ZIP**. GitHub displays source files. Open the saved HTML in a browser with Ed25519 support. No account or API is required.
+
+Select **dual** and run the bundled example. Then try **feasible**. Both use a fictional budget that allows one of three equally valued projects.
+
+| Decision | Score | Proven upper bound | Gap | Result |
+| --- | ---: | ---: | ---: | --- |
+| Fund one project | 1 | 1 | 0 | **OPTIMAL** |
+| Fund none | 0 | 1 | 1 | **FEASIBLE** |
+
+An optimal score says nothing about who signed the evidence. Check the context indicator separately. The examples use demonstration keys or unsigned reports.
+
+## Check public data
+
+| Study | Reproduce locally | Scope |
+| --- | --- | --- |
+| [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
+| [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
+
+```sh
+python -B studies/check.py
+node studies/check.mjs
+```
+
+The second command also changes the claimed score and checks that the verifier rejects it. [Inspect the public algorithms and limits](SCOPE.md).
+
 ## What it verifies
 
 | Check | Meaning |
@@ -13,26 +40,20 @@ Independent mathematical decision verification for AI agents, DAOs and enterpris
 | Signature | Signed evidence is checked against the supplied public key. |
 | Context | Trust anchors, validity and registry information are checked where supplied and supported. |
 
-## Architecture
+## How to read a mathematically valid report
 
 ```mermaid
-flowchart LR
- A[Policy and decision] --> V[Independent PoVP verifier]
- B[Evidence and public trust anchors] --> V
- V --> R[Verification result]
+flowchart TD
+ A[Submitted decision] --> V{Feasible?}
+ V -->|No| R[Rejected]
+ V -->|Yes| B{Score reaches verified bound?}
+ B -->|Yes| O[Optimal]
+ B -->|No| F[Feasible with a gap]
 ```
 
 The proprietary optimization engine is not distributed here. The verifier checks evidence independently; it does not issue certificates, hold funds or authorize transactions. Blockchain is not required.
 
-## Quick start — offline
-
-1. Download and extract the source archive.
-2. Open [the offline verifier](typescript/verifier-offline.html) in a browser with Ed25519 support. The Spanish file opens in Spanish and the [English file](typescript/verifier-offline-en.html) opens in English. Both include the same language control: English, Español, Deutsch, Français, Português, Italiano, 中文 and 日本語.
-3. Select the dual example and run it: expect **OPTIMAL** (ÓPTIMO in Spanish, ÓTIMO in Portuguese, 最优 in Chinese, 最適 in Japanese).
-4. Select the feasible example: expect **FEASIBLE** (FACTIBLE in Spanish), with a gap of 1. The technical status code stays `VALID_UNSIGNED_REPORT` in every language.
-5. For historical signature verification, load [dual.povp](typescript/examples/dual.povp) and [demo pins](typescript/examples/dual.demo-pins.json). Demo pins are not production trust anchors.
-
-The examples use fictional data. No account or remote API is required.
+The interface supports English, Español, Deutsch, Français, Português, Italiano, 中文 and 日本語. For historical signature checks, use [dual.povp](typescript/examples/dual.povp) and [demo pins](typescript/examples/dual.demo-pins.json).
 
 ## Developer quick start
 
@@ -44,7 +65,7 @@ The examples use fictional data. No account or remote API is required.
 
 ## Benchmarks
 
-[Measured external-tool experiments and runnable public verifier benchmark](BENCHMARKS.md).
+[Run the local verifier benchmark](BENCHMARKS.md).
 
 ## Scope and limitations
 

@@ -1,6 +1,6 @@
 # Security policy
 
-If private reporting is enabled, [report a vulnerability privately through GitHub](https://github.com/veridagma/Veridagma-Release/security/advisories/new). If the form is unavailable, ask a maintainer for a private channel without disclosing the issue. Keep security details out of public issues and pull requests.
+In this repository, open **Security → Report a vulnerability** if available. If the form is unavailable, ask [the maintainers](mailto:contact@veridagma.com) for a secure channel without sharing sensitive details. Keep security details out of public issues and pull requests.
 
 ## What to include
 
@@ -14,4 +14,4 @@ Remove credentials, private keys, confidential policies and personal data before
 
 PoVP 0.6 Alpha is experimental. It carries no production security guarantee. We offer no bounty or guaranteed response time.
 
-For ordinary bugs without security implications, use [GitHub Issues](https://github.com/veridagma/Veridagma-Release/issues).
+For ordinary bugs without security implications, use the Issues tab in this repository when available.

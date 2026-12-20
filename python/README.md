@@ -1,6 +1,6 @@
 # Python verifier 0.6 Alpha
 
-Experimental release candidate; see [root README](../README.md). Python 3.11+ (3.10 is end-of-life). Release validation target: patched Python 3.13 (3.13.18+, exact Linux wheel-lock validation), with cryptography 51.0.1. See [validation notes](../VALIDATION.md).
+Experimental release; see [root README](../README.md). Python 3.11+ (3.10 is end-of-life). Release validation target: patched Python 3.13 (3.13.18+, exact Linux wheel-lock validation), with cryptography 51.0.1. See [validation notes](../VALIDATION.md).
 
 ```sh
 python -m pip install .

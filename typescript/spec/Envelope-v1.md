@@ -1,6 +1,6 @@
 # PoVP portable envelope v1 — draft
 
-Status: private review candidate, not an adopted public standard. The envelope transports existing PoVP v1/v2 certificates; it does not change signature domains or mathematical semantics. No new signature is generated when wrapping.
+Status: experimental draft, not an adopted public standard. The envelope transports existing PoVP v1/v2 certificates; it does not change signature domains or mathematical semantics. No new signature is generated when wrapping.
 
 ## Wire format
 
@@ -51,6 +51,6 @@ CLI exit 0 means the *requested operation* succeeded, including inspection or hi
 
 Zero custody, zero execution, zero financial authorization. No truth of input data, legal compliance, identity, revocation, replay protection, timestamp, privacy or financial outcome guarantee. The envelope does not require a separate manifest because the existing nested signatures commit to all mathematical content; embedded keys are bound by key IDs and signature validation. The envelope is not separately signed. If application metadata is security-relevant it must be covered by an approved signed protocol field, not by unsigned external annotations. Resource budgets are engineering limits, not guarantees of denial-of-service resistance.
 
-## Security review candidate 0.3
+## Security profile 0.3
 
 The proposed stricter signature acceptance profile is documented in `Ed25519-Verification-Profile-draft.md`. Candidate verifiers implement it for their supported inner versions. No envelope field or hash is changed. Revocation and trusted time remain outside this revision.

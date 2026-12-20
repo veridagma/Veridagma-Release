@@ -1,0 +1,42 @@
+# Two checks on public data
+
+Run from the repository root with Python 3.11+ and Node 22+. Both commands work offline. The Python check uses the standard library and the bundled verifier. Node reads the same unsigned report and tests a deliberately altered score.
+
+```sh
+python -B studies/check.py
+node studies/check.mjs
+```
+
+## Arbitrum STIP · What if every grant had to be paid in full?
+
+[57 proposals](stip.csv) request 74,050,544 ARB. A budget of 50 million ARB covers the first 29 ranked requests and leaves 461,956 ARB for a partial allocation. The historical comparison and the model below use different rules.
+
+For this **hypothetical** allocation, each request is either fully funded or excluded. The objective maximizes the sum of favorable voting power across funded proposals. The same voter may appear in multiple proposals. The score measures neither unique voters nor economic impact.
+
+| Quantity | Verified scenario |
+| --- | ---: |
+| Funded proposals | 54 of 57 |
+| Selected amount | 49,050,544 ARB |
+| Unallocated budget | 949,456 ARB |
+| Score and proven upper bound | 7,669,263,722.08 |
+| Gap | 0 |
+
+The proposed selection excludes GMX, MUX Protocol and Gains Network. To check it, Python reconstructs the [policy](stip-policy.json) and [report](stip-report.json) from the CSV and compares their canonical bytes. The verifier checks the budget, objective and integer knapsack bound. Voting power is encoded in hundredths. The files are unsigned. The validity fields are placeholders for a research model.
+
+**Try it in the browser.** Open the offline HTML, select the unsigned report mode and load the two JSON files above. Expect an optimal result with a zero gap and an unverified context.
+
+### Sources and limits
+
+The CSV transcribes the 57 passing rows in the [Inspex dashboard](https://docs.google.com/spreadsheets/d/1nQrcwTjsA4IXmZiSTodkjnfHRrO1MpdydJm4BO8bAn8/edit), linked by [Arbitrum Hub](https://www.arbitrumhub.io/incentive-programs/short-term-incentive-program/). Compare the [original policy](https://forum.arbitrum.foundation/t/arbitrums-short-term-incentive-program-arbitrum-improvement-proposal/16131) and [October 2023 announcement](https://forum.arbitrum.foundation/t/stip-grant-recipients-update/18884). The snapshot does not reconcile all 97 votes or the larger aggregate in the announcement. It excludes later revisions and makes no determination about eligibility, individual ballots, transfers or real savings.
+
+## FCC Auction 107 · Do the license prices add up?
+
+[License prices](fcc107.csv) retain only license ID, gross price and net price in whole US dollars. Python checks distinct license IDs, nonnegative prices, net at most gross and both totals.
+
+| Licenses | Gross | Net |
+| ---: | ---: | ---: |
+| 5,684 | $81,168,677,645 | $81,114,481,921 |
+
+To reconstruct the CSV, obtain the results by license from the [FCC Auction 107 public data](https://auctiondata.fcc.gov/public/projects/auction107). Keep the original row order and select `license`, `gross_license_price` and `net_license_price`. Rename the last two fields to `gross_usd` and `net_usd`. The source CSV used here has SHA-256 `83cc9c3da93fcd43246fa2d7aacb37a53a78be50e7e7b10e34f725bf73599777`.
+
+This is an arithmetic reconciliation. It does not replay the bidding rounds or certify auction optimality. Neither study implies endorsement. File hashes check consistency with a trusted copy. They cannot authenticate the original sources.
