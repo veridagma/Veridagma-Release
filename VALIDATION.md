@@ -4,6 +4,8 @@ From the repository root on Linux, run these checks with the dependencies in the
 
 ```sh
 sha256sum -c SHA256SUMS.txt
+python -B studies/gemini/check.py
+node studies/gemini/check.cjs
 python -B studies/check.py
 node studies/check.mjs
 (cd python && python -m unittest discover -s tests -v)

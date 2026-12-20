@@ -100,6 +100,11 @@ studies/README.md
 studies/check.mjs
 studies/check.py
 studies/fcc107.csv
+studies/gemini/README.md
+studies/gemini/check.cjs
+studies/gemini/check.py
+studies/gemini/demo.html
+studies/gemini/evidence.json
 studies/stip-policy.json
 studies/stip-report.json
 studies/stip.csv

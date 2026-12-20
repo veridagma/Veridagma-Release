@@ -44,6 +44,19 @@ with sync_playwright() as p:
         assert page.locator('#state').inner_text() == 'ÓPTIMO'
         assert page.locator('#gap').inner_text() == '0'
         assert page.locator('#contextStatus').inner_text() == 'No'
+        page.goto((root.parent / 'studies' / 'gemini' / 'demo.html').as_uri())
+        for lang in ('en', 'es'):
+            page.locator('#lang').select_option(lang)
+            for i, code in enumerate(['PASS', 'BUDGET_RANGE', 'INTENT_MISMATCH', 'BUDGET_RANGE']):
+                page.locator('#cases button').nth(i).click()
+                expect(page.locator('#result')).to_have_attribute('data-code', code)
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+            page.locator('#cases button').nth(2).click()
+            page.locator('#amount').fill('3500')
+            expect(page.locator('#result')).to_have_attribute('data-code', 'PASS')
+            page.locator('#reset').click()
+            expect(page.locator('#result')).to_have_attribute('data-code', 'INTENT_MISMATCH')
+        print('PASS Gemini offline EN and ES', viewport, flush=True)
         assert not errors, errors
         assert not remote, remote
         print('PASS browser fixtures and STIP', viewport, flush=True)

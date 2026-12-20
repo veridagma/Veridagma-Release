@@ -13,6 +13,8 @@ print(sys.version)
 PY
 node -e 'const [a,b]=process.versions.node.split(".").map(Number); if(a!==22||b<24) throw Error("BLOCKED: use patched Node 22.24.0+ within 22.x"); console.log(process.version,process.versions.openssl)'
 sha256sum -c SHA256SUMS.txt
+"$py" -B studies/gemini/check.py
+node studies/gemini/check.cjs
 python3 -B studies/check.py
 node studies/check.mjs
 work=$(mktemp -d)

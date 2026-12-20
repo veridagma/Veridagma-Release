@@ -1,8 +1,10 @@
-# Two checks on public data
+# Three reproducible studies
 
-Run from the repository root with Python 3.11+ and Node 22+. Both commands work offline. The Python check uses the standard library and the bundled verifier. Node reads the same unsigned report and tests a deliberately altered score.
+Run from the repository root with Python 3.11+ and Node 22+. All four commands work offline. The first pair replays the [Gemini allocation study](gemini/README.md). The second pair checks the public data below. The Python check uses the standard library and the bundled verifier. Node reads the same unsigned report and tests a deliberately altered score.
 
 ```sh
+python -B studies/gemini/check.py
+node studies/gemini/check.cjs
 python -B studies/check.py
 node studies/check.mjs
 ```

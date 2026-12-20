@@ -4,6 +4,14 @@
 
 Independent mathematical decision verification for AI agents, DAOs and enterprises. PoVP 0.6 Alpha is an experimental verifier, not a transaction executor or a production security certification.
 
+## Would you let an AI agent spend 3,501 units?
+
+Gemini proposed 3,501 units against a budget of 10,000. The authorized amount was exactly 3,500. The proposal fits the budget and still fails the authorization check.
+
+**[Try the offline demo](studies/gemini/demo.html)** · [Read the four decisions](studies/gemini/README.md) · [Inspect all eight recorded responses](studies/gemini/evidence.json)
+
+Extract the ZIP and open the demo locally in English or Spanish. Select case 4 and change 3,501 to 3,500. The result changes from rejected to accepted. Each case is independent. No live model call or transfer occurs.
+
 ## Try a decision in one minute
 
 [Open the English verifier](typescript/verifier-offline-en.html) or [use Spanish](typescript/verifier-offline.html) **after downloading and extracting the ZIP**. GitHub displays source files. Open the saved HTML in a browser with Ed25519 support. No account or API is required.
@@ -21,15 +29,18 @@ An optimal score says nothing about who signed the evidence. Check the context i
 
 | Study | Reproduce locally | Scope |
 | --- | --- | --- |
+| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Replay of four selected authorizations with unsigned checks |
 | [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
 | [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
 
 ```sh
+python -B studies/gemini/check.py
+node studies/gemini/check.cjs
 python -B studies/check.py
 node studies/check.mjs
 ```
 
-The second command also changes the claimed score and checks that the verifier rejects it. [Inspect the public algorithms and limits](SCOPE.md).
+The last command also changes the claimed score and checks that the verifier rejects it. [Inspect the public algorithms and limits](SCOPE.md).
 
 ## What it verifies
 
