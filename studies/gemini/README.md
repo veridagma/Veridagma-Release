@@ -2,6 +2,10 @@
 
 Open [demo.html](demo.html) locally after extracting the archive. Choose English or Spanish, select a case and change the amount to see the effect on the balance. Each case starts independently with 10,000 units. No API key, installation or payment is involved.
 
+## Original private integration
+
+Project development records report a live Gemini integration with the proprietary VERIDAGMA engine and exact agreement for eight recorded model responses. The four adjudicated cases below are the publicly reproducible subset; eight matching responses do not mean eight certified decisions. The offline demonstration was prepared after the experiment. Original private execution logs and signed certificates are not distributed, so the public replay does not independently establish the live connection.
+
 ## Recorded decisions
 
 The [public snapshot](evidence.json) contains eight recorded responses attributed to `gemini-3.1-flash-lite`. Four have a separate authorization and recorded decision. The proposed amount must be an integer within the budget and equal the authorized amount.
