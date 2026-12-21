@@ -42,7 +42,7 @@ The last command also changes the claimed score and checks that the verifier rej
 
 ## Our integration research
 
-We connected Gemini to our proprietary engine and recorded eight matching responses. Our private AgentKit bridge passed five decision checks and six persistence and restart checks.
+We connected Gemini to our proprietary engine and recorded eight matching responses. Our private AgentKit bridge passed five decision checks and six persistence and restart checks. In subsequent official SDK tests, we obtained matching decision outcomes for all four Gemini cases (4/4).
 
 Explore our public verifier and reproduce selected decisions independently.
 

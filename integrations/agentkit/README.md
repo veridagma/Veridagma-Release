@@ -2,7 +2,7 @@
 
 ## Integration status
 
-We successfully tested our private integration, passing five decision checks and six persistence and restart checks. Explore our [integration study](../../studies/agentkit/README.md). Our public action provider is a separate development milestone and is not yet released. The private integration is not independently reproduced here.
+We successfully tested our private integration, passing five decision checks and six persistence and restart checks. In subsequent official SDK tests, we obtained matching decision outcomes for all four Gemini cases (4/4). Explore our [integration study](../../studies/agentkit/README.md). Our public action provider is a separate development milestone and is not yet released. The private integration is not independently reproduced here.
 
 We are designing the public integration for verification only: an agent supplies an existing PoVP certificate and independently obtained trust references to the standalone verifier. It receives a verification result, not permission to execute a transaction. No wallet, custody, transaction signing or payment execution is required by the verifier.
 
