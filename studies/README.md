@@ -1,4 +1,4 @@
-# Our studies · Mathematical verification in practice
+# Our studies · Mathematical decision verification and AI agent guardrails
 
 We apply VERIDAGMA to agent decisions and public allocation data. Explore our reproducible examples of policy compliance, exact optimality and arithmetic reconciliation.
 
@@ -11,7 +11,11 @@ python -B studies/check.py
 node studies/check.mjs
 ```
 
-## Arbitrum STIP · What if every grant had to be paid in full?
+## Mathematical decision verification
+
+We verify formal allocations, budgets and selected optimization claims. Our case studies make the mathematical evidence inspectable independently.
+
+### Arbitrum STIP · What if every grant had to be paid in full?
 
 [57 proposals](stip.csv) request 74,050,544 ARB. A budget of 50 million ARB covers the first 29 ranked requests and leaves 461,956 ARB for a partial allocation. The historical comparison and the model below use different rules.
 
@@ -33,7 +37,7 @@ The proposed selection excludes GMX, MUX Protocol and Gains Network. To check it
 
 The CSV transcribes the 57 passing rows in the [Inspex dashboard](https://docs.google.com/spreadsheets/d/1nQrcwTjsA4IXmZiSTodkjnfHRrO1MpdydJm4BO8bAn8/edit), linked by [Arbitrum Hub](https://www.arbitrumhub.io/incentive-programs/short-term-incentive-program/). Compare the [original policy](https://forum.arbitrum.foundation/t/arbitrums-short-term-incentive-program-arbitrum-improvement-proposal/16131) and [October 2023 announcement](https://forum.arbitrum.foundation/t/stip-grant-recipients-update/18884). The snapshot does not reconcile all 97 votes or the larger aggregate in the announcement. It excludes later revisions and makes no determination about eligibility, individual ballots, transfers or real savings.
 
-## FCC Auction 107 · Do the license prices add up?
+### FCC Auction 107 · Do the license prices add up?
 
 [License prices](fcc107.csv) retain only license ID, gross price and net price in whole US dollars. Python checks distinct license IDs, nonnegative prices, net at most gross and both totals.
 
@@ -45,14 +49,26 @@ To reconstruct the CSV, obtain the results by license from the [FCC Auction 107 
 
 This is an arithmetic reconciliation. It does not replay the bidding rounds or certify auction optimality. Neither study implies endorsement. File hashes check consistency with a trusted copy. They cannot authenticate the original sources.
 
-## AgentKit · Verification-only integration
+### BEAD · Conditional funding scenario
 
-Explore our [integration validation study](agentkit/README.md), [reported results](agentkit/historical-results.json) and [multilingual summary](agentkit/SUMMARY.i18n.md). This report is separate from the three offline reproducible studies above. No proprietary engine or private bridge is distributed.
+We analyze a conditional funding scenario using public data. We report $644,372,244.74 in hypothetical potential savings across $18,474,141,013.60 analyzed. We do not claim realized savings or an official audit. [Read our website study](https://veridagma.com/bead-conditional.html).
 
-## LangChain + Gemini · Live-model integration
+## AI agent guardrails
+
+We integrate deterministic policy verification between AI proposals and execution. Our studies document separate experiments, not partnerships or production certification.
+
+### Gemini · Independent decision verification
+
+We connected Gemini to our proprietary mathematical engine and publicly replay four selected authorization cases: one accepted and three rejected. [Read our Gemini study](gemini/README.md) or [try our offline demo](gemini/demo.html).
+
+### AgentKit · Verification-only integration
+
+Explore our [integration validation study](agentkit/README.md), [reported results](agentkit/historical-results.json) and [multilingual summary](agentkit/SUMMARY.i18n.md). This report is separate from our offline reproducible studies. No proprietary engine or private bridge is distributed.
+
+### LangChain + Gemini · Live-model integration
 
 We connected LangChain to Gemini 3.5 Flash-Lite and our mathematical verification engine, passing **30/30 technical tests and 4/4 live-model cases**. [Read our results and multilingual summary](langchain/README.md) and [inspect the reported outcome data](langchain/results.json). We used synthetic proposals and executed no financial transactions. Our private test environment is not distributed with the standalone verifier.
 
-## CrewAI + Gemini · Multi-agent verification
+### CrewAI + Gemini · Multi-agent verification
 
 We integrated CrewAI with Gemini 3.5 Flash-Lite and our mathematical verification engine. We passed **29/29 technical tests and 16/16 distinct live-model scenarios across three runs**, verifying the proposal handoff between two AI agents and signed evidence in the six cases reaching our engine. [Read our study and ten-language summary](crewai/README.md) and [inspect our reported outcomes](crewai/results.json). We used synthetic proposals and executed no financial transactions. We publish the outcome summary, not our proprietary engine or private test artifacts.

@@ -10,39 +10,53 @@ PoVP 0.6 Alpha combines deterministic policy checks, exact mathematical evidence
 
 **Zero custody · Model-agnostic · Blockchain optional**
 
-## Independent verification for AI decisions
+## Our two solution areas
 
-We separate decision generation from mathematical verification. Instead of asking an AI model to judge its own output, we check the submitted decision against explicit policies and supported mathematical evidence. Our goal is to make decision assurance a reusable infrastructure layer, from agent authorizations to constrained resource allocation.
+We apply the same mathematical verification foundation to two distinct decision workflows.
 
-## What we bring to your decision workflow
+| Solution | What we deliver | Explore |
+| --- | --- | --- |
+| Mathematical decision verification | We verify formal budgets, allocations, constraints and supported optimality claims. | [Our verification studies](#mathematical-decision-verification) |
+| AI agent guardrails | We check proposed AI actions against approved policy before execution, producing independently verifiable evidence where supported. | [Our agent integrations](#ai-agent-guardrails) |
 
-- **AI agents:** check proposed actions against explicit authorization and policy constraints before execution.
-- **DAOs and grants:** verify allocation feasibility and supported optimality claims against formal budgets and objectives.
-- **Enterprises:** inspect mathematical evidence independently of the system that produced the decision, supporting auditable workflows.
+## Mathematical decision verification
 
-Our public verifier supports exact objectives, dual bounds, cuts, branch proofs and selected discrete optimization models. We combine mathematical evidence with cryptographic verification without taking custody or executing transactions.
-
-## Our results · From AI decisions to large-scale allocations
+We work with constrained allocation and optimization problems for DAOs, grants and enterprises. Our public verifier supports exact objectives, dual bounds, cuts, branch proofs and selected discrete optimization models. We combine mathematical evidence with cryptographic verification without taking custody or executing transactions.
 
 | Study | Results | Scope |
 | --- | --- | --- |
-| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Our experimental integration; offline replay of four selected authorizations |
-| [LangChain + Gemini](studies/langchain/README.md) | 30/30 technical tests; 4/4 live-model cases | End-to-end verification with a live Gemini model, synthetic proposals and signed evidence |
-| [CrewAI + Gemini](studies/crewai/README.md) | 29/29 technical tests; 16/16 distinct live-model scenarios across three runs | Two AI agent roles, verified proposal handoff and signed evidence |
-| [AgentKit](studies/agentkit/README.md) | Our private integration: 5/5 decision checks and 6/6 persistence checks | Verification-only; private bridge not distributed |
-| [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
-| [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
+| [Arbitrum STIP](studies/README.md#arbitrum-stip--what-if-every-grant-had-to-be-paid-in-full) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
+| [FCC Auction 107](studies/README.md#fcc-auction-107--do-the-license-prices-add-up) | 5,684 licenses and $81,114,481,921 net | Public repository: reconciliation of published license prices |
+| [BEAD](https://veridagma.com/bead-conditional.html) | $18.47 billion analyzed; $644.37 million in conditional potential savings | Website study; hypothetical scenario, not realized savings |
+
+[Explore our verification studies](studies/README.md#mathematical-decision-verification).
 
 ```sh
-python -B studies/gemini/check.py
-node studies/gemini/check.cjs
 python -B studies/check.py
 node studies/check.mjs
 ```
 
-The last command also changes the claimed score and checks that the verifier rejects it. [Inspect the public algorithms and limits](SCOPE.md).
+The Node command also changes the claimed score and checks that our verifier rejects it. [Inspect our public algorithms and limits](SCOPE.md).
 
-## Our integration research
+## AI agent guardrails
+
+We separate decision generation from mathematical verification. Instead of asking an AI model to judge its own output, we check the submitted proposal against explicit policies and supported mathematical evidence before it reaches execution.
+
+| Integration | Results | Scope |
+| --- | --- | --- |
+| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Our experimental integration; offline replay of four selected authorizations |
+| [AgentKit](studies/agentkit/README.md) | 5/5 decision checks and 6/6 persistence checks; 4/4 matching outcomes with the official SDK | Verification-only; private bridge not distributed |
+| [LangChain + Gemini](studies/langchain/README.md) | 30/30 technical tests; 4/4 live-model cases | End-to-end verification with a live Gemini model, synthetic proposals and signed evidence |
+| [CrewAI + Gemini](studies/crewai/README.md) | 29/29 technical tests; 16/16 distinct live-model scenarios across three runs | Two AI agent roles, verified proposal handoff and signed evidence |
+
+We develop and evaluate our integrations independently; we do not claim a commercial partnership or endorsement.
+
+```sh
+python -B studies/gemini/check.py
+node studies/gemini/check.cjs
+```
+
+### Our integration results
 
 We connected Gemini to our proprietary engine and recorded eight matching responses. Our private AgentKit bridge passed five decision checks and six persistence and restart checks. In subsequent official SDK tests, we obtained matching decision outcomes for all four Gemini cases (4/4).
 
@@ -52,7 +66,7 @@ We have also integrated CrewAI and Gemini 3.5 Flash-Lite with our mathematical v
 
 Explore our public verifier and reproduce selected decisions independently.
 
-## Gemini: from model output to independent policy verification
+### Gemini: from model output to independent policy verification
 
 Our Gemini experiment illustrates the integration boundary: the model proposes, our verification layer checks. The deliberately small authorization example makes the result easy to inspect; it is not a benchmark of our engine's optimization capabilities.
 
@@ -98,6 +112,158 @@ flowchart TD
 The proprietary optimization engine is not distributed here. The verifier checks evidence independently; it does not issue certificates, hold funds or authorize transactions. Blockchain is not required.
 
 The interface supports English, Español, Deutsch, Français, Português, Italiano, 中文 and 日本語. For historical signature checks, use [dual.povp](typescript/examples/dual.povp) and [demo pins](typescript/examples/dual.demo-pins.json).
+
+## Our two solution areas in ten languages
+
+<details>
+<summary>English</summary>
+
+**Mathematical decision verification**
+
+We verify budgets, allocations and formal optimization decisions, and publish our studies with mathematical evidence and reproducible results.
+
+**AI agent guardrails**
+
+We integrate our mathematical verification layer between AI proposals and execution. We check explicit policies, reject noncompliant proposals and provide independently verifiable evidence. Explore our integrations and test results.
+
+[Verification studies](#mathematical-decision-verification) · [AI agent guardrails](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>Español</summary>
+
+**Verificación matemática de decisiones**
+
+Verificamos presupuestos, asignaciones y decisiones de optimización formal, y publicamos nuestros estudios con evidencias matemáticas y resultados reproducibles.
+
+**Guardarraíles para agentes de IA**
+
+Integramos nuestra capa de verificación matemática entre las propuestas de la IA y su ejecución. Comprobamos políticas explícitas, rechazamos propuestas no conformes y aportamos evidencias verificables de forma independiente. Descubre nuestras integraciones y resultados.
+
+[Estudios de verificación](#mathematical-decision-verification) · [Guardarraíles para agentes de IA](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>Deutsch</summary>
+
+**Mathematische Entscheidungsprüfung**
+
+Wir prüfen Budgets, Zuteilungen und formale Optimierungsentscheidungen und veröffentlichen unsere Studien mit mathematischen Nachweisen und reproduzierbaren Ergebnissen.
+
+**Guardrails für KI-Agenten**
+
+Wir integrieren unsere mathematische Prüfschicht zwischen KI-Vorschlag und Ausführung. Wir prüfen explizite Regeln, weisen regelwidrige Vorschläge zurück und liefern unabhängig überprüfbare Nachweise. Entdecken Sie unsere Integrationen und Testergebnisse.
+
+[Verifizierungsstudien](#mathematical-decision-verification) · [KI-Agenten-Guardrails](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+**Vérification mathématique des décisions**
+
+Nous vérifions les budgets, les allocations et les décisions d’optimisation formelle, et publions nos études avec des preuves mathématiques et des résultats reproductibles.
+
+**Garde-fous pour les agents IA**
+
+Nous intégrons notre couche de vérification mathématique entre les propositions de l’IA et leur exécution. Nous contrôlons les règles explicites, rejetons les propositions non conformes et fournissons des preuves vérifiables indépendamment. Découvrez nos intégrations et nos résultats.
+
+[Études de vérification](#mathematical-decision-verification) · [Garde-fous pour agents IA](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>Português (Portugal)</summary>
+
+**Verificação matemática de decisões**
+
+Verificamos orçamentos, afetações de recursos e decisões de otimização formal, e publicamos os nossos estudos com evidências matemáticas e resultados reproduzíveis.
+
+**Salvaguardas para agentes de IA**
+
+Integramos a nossa camada de verificação matemática entre as propostas da IA e a sua execução. Verificamos regras explícitas, rejeitamos propostas não conformes e fornecemos evidências verificáveis de forma independente. Conheça as nossas integrações e resultados.
+
+[Estudos de verificação](#mathematical-decision-verification) · [Salvaguardas para agentes de IA](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>Português (Brasil)</summary>
+
+**Verificação matemática de decisões**
+
+Verificamos orçamentos, alocações e decisões de otimização formal, e publicamos nossos estudos com evidências matemáticas e resultados reproduzíveis.
+
+**Salvaguardas para agentes de IA**
+
+Integramos nossa camada de verificação matemática entre as propostas da IA e sua execução. Verificamos regras explícitas, rejeitamos propostas não conformes e fornecemos evidências verificáveis de forma independente. Conheça nossas integrações e resultados.
+
+[Estudos de verificação](#mathematical-decision-verification) · [Salvaguardas para agentes de IA](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>Italiano</summary>
+
+**Verifica matematica delle decisioni**
+
+Verifichiamo bilanci, allocazioni e decisioni di ottimizzazione formale, e pubblichiamo i nostri studi con evidenze matematiche e risultati riproducibili.
+
+**Guardrail per gli agenti IA**
+
+Integriamo il nostro livello di verifica matematica tra le proposte dell’IA e la loro esecuzione. Verifichiamo regole esplicite, respingiamo proposte non conformi e forniamo evidenze verificabili in modo indipendente. Scopri le nostre integrazioni e i risultati.
+
+[Studi di verifica](#mathematical-decision-verification) · [Guardrail per agenti IA](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>日本語</summary>
+
+**意思決定の数学的検証**
+
+私たちは予算、資源配分、形式的な最適化に基づく意思決定を検証し、数学的証拠と再現可能な結果を備えた研究を公開しています。
+
+**AIエージェントのガードレール**
+
+私たちはAIの提案と実行の間に数学的検証レイヤーを組み込みます。明示的なポリシーを検証し、違反する提案を拒否して、独立に検証できる証拠を提供します。統合事例とテスト結果をご覧ください。
+
+[検証事例](#mathematical-decision-verification) · [AIエージェントのガードレール](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>简体中文</summary>
+
+**决策的数学验证**
+
+我们验证预算、资源分配和形式化优化决策，并发布包含数学证据和可复现结果的研究。
+
+**AI 智能体护栏**
+
+我们在 AI 提案与执行之间集成数学验证层，检查明确的策略，拒绝不符合规则的提案，并提供可独立验证的证据。了解我们的集成与测试结果。
+
+[验证研究](#mathematical-decision-verification) · [AI 智能体护栏](#ai-agent-guardrails)
+
+</details>
+
+<details>
+<summary>繁體中文</summary>
+
+**決策的數學驗證**
+
+我們驗證預算、資源分配和形式化最佳化決策，並發布包含數學證據和可重現結果的研究。
+
+**AI 代理護欄**
+
+我們在 AI 提案與執行之間整合數學驗證層，檢查明確的策略，拒絕不符合規則的提案，並提供可獨立驗證的證據。了解我們的整合與測試結果。
+
+[驗證研究](#mathematical-decision-verification) · [AI 代理護欄](#ai-agent-guardrails)
+
+</details>
 
 ## Developer quick start
 
