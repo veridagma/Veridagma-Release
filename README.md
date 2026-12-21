@@ -128,6 +128,10 @@ We integrate our mathematical verification layer between AI proposals and execut
 
 [Verification studies](#mathematical-decision-verification) · [AI agent guardrails](#ai-agent-guardrails)
 
+**Remote witness validation**
+
+We validated our experimental local CORE integration with a remote VPS witness. We checked signed checkpoint continuity, rejected an over-limit proposal and a restored local snapshot, and verified fail-closed behavior and recovery during a controlled service stop. Our test journal remained at sequence 3 during the outage. We used synthetic proposals and executed no transfers. We still administer both ends, and independent administration and production readiness remain unverified.
+
 </details>
 
 <details>
@@ -142,6 +146,10 @@ Verificamos presupuestos, asignaciones y decisiones de optimización formal, y p
 Integramos nuestra capa de verificación matemática entre las propuestas de la IA y su ejecución. Comprobamos políticas explícitas, rechazamos propuestas no conformes y aportamos evidencias verificables de forma independiente. Descubre nuestras integraciones y resultados.
 
 [Estudios de verificación](#mathematical-decision-verification) · [Guardarraíles para agentes de IA](#ai-agent-guardrails)
+
+**Validación del testigo remoto**
+
+Hemos validado nuestra integración experimental del CORE local con un testigo remoto en un VPS. Comprobamos la continuidad de los puntos de control firmados, rechazamos una propuesta fuera de límite y una copia antigua del estado local, y verificamos el rechazo seguro y la recuperación durante una parada controlada del servicio. Nuestro diario mantuvo la secuencia 3 durante la interrupción. Usamos propuestas sintéticas y no ejecutamos transferencias. Seguimos administrando ambos extremos y quedan pendientes la independencia administrativa y la validación para producción.
 
 </details>
 
@@ -158,6 +166,10 @@ Wir integrieren unsere mathematische Prüfschicht zwischen KI-Vorschlag und Ausf
 
 [Verifizierungsstudien](#mathematical-decision-verification) · [KI-Agenten-Guardrails](#ai-agent-guardrails)
 
+**Validierung des entfernten Witness**
+
+Wir haben unsere experimentelle Integration des lokalen CORE mit einem entfernten Witness auf einem VPS validiert. Wir prüften die Kontinuität signierter Checkpoints, wiesen einen Vorschlag über dem Limit und einen wiederhergestellten lokalen Stand zurück und bestätigten das sichere Ablehnen sowie die Wiederherstellung bei einem kontrollierten Dienststopp. Unser Testjournal blieb während des Ausfalls bei Sequenz 3. Wir nutzten synthetische Vorschläge und führten keine Übertragungen aus. Wir verwalten weiterhin beide Endpunkte. Unabhängige Verwaltung und Produktionsreife sind noch ungeprüft.
+
 </details>
 
 <details>
@@ -172,6 +184,10 @@ Nous vérifions les budgets, les allocations et les décisions d’optimisation 
 Nous intégrons notre couche de vérification mathématique entre les propositions de l’IA et leur exécution. Nous contrôlons les règles explicites, rejetons les propositions non conformes et fournissons des preuves vérifiables indépendamment. Découvrez nos intégrations et nos résultats.
 
 [Études de vérification](#mathematical-decision-verification) · [Garde-fous pour agents IA](#ai-agent-guardrails)
+
+**Validation du témoin distant**
+
+Nous avons validé notre intégration expérimentale du CORE local avec un témoin distant sur VPS. Nous avons vérifié la continuité des points de contrôle signés, rejeté une proposition dépassant la limite et un ancien état local restauré, puis vérifié le rejet sécurisé et la reprise lors d’un arrêt contrôlé du service. Notre journal est resté à la séquence 3 pendant l’interruption. Nous avons utilisé des propositions synthétiques sans exécuter de transfert. Nous administrons encore les deux extrémités. L’administration indépendante et l’aptitude à la production restent à valider.
 
 </details>
 
@@ -188,6 +204,10 @@ Integramos a nossa camada de verificação matemática entre as propostas da IA 
 
 [Estudos de verificação](#mathematical-decision-verification) · [Salvaguardas para agentes de IA](#ai-agent-guardrails)
 
+**Validação do testemunho remoto**
+
+Validámos a nossa integração experimental do CORE local com um testemunho remoto num VPS. Verificámos a continuidade dos pontos de controlo assinados, rejeitámos uma proposta acima do limite e um estado local antigo restaurado, e confirmámos a rejeição segura e a recuperação durante uma paragem controlada do serviço. O nosso diário manteve a sequência 3 durante a interrupção. Usámos propostas sintéticas e não executámos transferências. Continuamos a administrar ambas as pontas. A administração independente e a prontidão para produção continuam por validar.
+
 </details>
 
 <details>
@@ -202,6 +222,10 @@ Verificamos orçamentos, alocações e decisões de otimização formal, e publi
 Integramos nossa camada de verificação matemática entre as propostas da IA e sua execução. Verificamos regras explícitas, rejeitamos propostas não conformes e fornecemos evidências verificáveis de forma independente. Conheça nossas integrações e resultados.
 
 [Estudos de verificação](#mathematical-decision-verification) · [Salvaguardas para agentes de IA](#ai-agent-guardrails)
+
+**Validação da testemunha remota**
+
+Validamos nossa integração experimental do CORE local com uma testemunha remota em um VPS. Verificamos a continuidade dos pontos de controle assinados, rejeitamos uma proposta acima do limite e um estado local antigo restaurado, e confirmamos a rejeição segura e a recuperação durante uma parada controlada do serviço. Nosso diário manteve a sequência 3 durante a interrupção. Usamos propostas sintéticas e não executamos transferências. Ainda administramos as duas pontas. A administração independente e a prontidão para produção seguem sem validação.
 
 </details>
 
@@ -218,6 +242,10 @@ Integriamo il nostro livello di verifica matematica tra le proposte dell’IA e 
 
 [Studi di verifica](#mathematical-decision-verification) · [Guardrail per agenti IA](#ai-agent-guardrails)
 
+**Validazione del testimone remoto**
+
+Abbiamo validato la nostra integrazione sperimentale del CORE locale con un testimone remoto su VPS. Abbiamo verificato la continuità dei checkpoint firmati, respinto una proposta oltre il limite e uno stato locale precedente ripristinato, e confermato il rifiuto sicuro e il recupero durante un arresto controllato del servizio. Il nostro registro è rimasto alla sequenza 3 durante l’interruzione. Abbiamo usato proposte sintetiche senza eseguire trasferimenti. Gestiamo ancora entrambi gli estremi. La gestione indipendente e l’idoneità alla produzione restano da verificare.
+
 </details>
 
 <details>
@@ -232,6 +260,10 @@ Integriamo il nostro livello di verifica matematica tra le proposte dell’IA e 
 私たちはAIの提案と実行の間に数学的検証レイヤーを組み込みます。明示的なポリシーを検証し、違反する提案を拒否して、独立に検証できる証拠を提供します。統合事例とテスト結果をご覧ください。
 
 [検証事例](#mathematical-decision-verification) · [AIエージェントのガードレール](#ai-agent-guardrails)
+
+**リモート Witness の検証**
+
+私たちはローカル CORE と VPS 上のリモート Witness の実験的な連携を検証しました。署名済みチェックポイントの連続性を確認し、上限を超える提案と復元された古いローカル状態を拒否しました。制御されたサービス停止時の安全な拒否と復旧も確認しました。中断中、テスト用ジャーナルはシーケンス 3 を維持しました。合成データの提案を使い、送金は実行していません。両端を引き続き私たちが管理しています。独立した管理と本番運用への適合性は未検証です。
 
 </details>
 
@@ -248,6 +280,10 @@ Integriamo il nostro livello di verifica matematica tra le proposte dell’IA e 
 
 [验证研究](#mathematical-decision-verification) · [AI 智能体护栏](#ai-agent-guardrails)
 
+**远程见证服务验证**
+
+我们验证了本地 CORE 与 VPS 远程见证服务的实验性集成。我们检查了签名检查点的连续性，拒绝了超限提案和恢复的旧本地状态，并在受控服务停止期间验证了安全拒绝和恢复。中断期间，我们的测试日志保持在序号 3。我们使用合成提案，没有执行转账。两端仍由我们管理，独立管理和生产就绪状态尚待验证。
+
 </details>
 
 <details>
@@ -263,7 +299,17 @@ Integriamo il nostro livello di verifica matematica tra le proposte dell’IA e 
 
 [驗證研究](#mathematical-decision-verification) · [AI 代理護欄](#ai-agent-guardrails)
 
+**遠端見證服務驗證**
+
+我們驗證了本機 CORE 與 VPS 遠端見證服務的實驗性整合。我們檢查了簽署檢查點的連續性，拒絕了超限提案和還原的舊本機狀態，並在受控服務停止期間驗證了安全拒絕和復原。中斷期間，我們的測試日誌維持在序號 3。我們使用合成提案，沒有執行轉帳。兩端仍由我們管理，獨立管理和正式上線準備程度尚待驗證。
+
 </details>
+
+### Remote witness validation
+
+We validated our experimental local CORE integration with a remote VPS witness. We checked signed checkpoint continuity, rejected an over-limit proposal and a restored local snapshot, and verified fail-closed behavior and recovery during a controlled service stop. Our test journal remained at sequence 3 during the outage. We used synthetic proposals and executed no transfers. We still administer both ends, and independent administration and production readiness remain unverified.
+
+The private test implementation and its keys are not included in this repository.
 
 ## Developer quick start
 
