@@ -1,4 +1,8 @@
-# Gemini allocation study
+# Gemini · Independent mathematical decision verification
+
+We built this experiment to demonstrate the separation between AI-generated proposals and deterministic policy verification. A model can produce a plausible answer that violates an explicit authorization. Our verification layer checks that decision against formal rules rather than relying on the model's confidence.
+
+The allocation example is deliberately small so that anyone can inspect the outcome. It illustrates the integration boundary, not the maximum mathematical complexity supported by VERIDAGMA. Explore our [verification scope](../../SCOPE.md) for supported proof methods and optimization evidence.
 
 Open [demo.html](demo.html) locally after extracting the archive. Choose English or Spanish, select a case and change the amount to see the effect on the balance. Each case starts independently with 10,000 units. No API key, installation or payment is involved.
 

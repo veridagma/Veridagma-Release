@@ -10,13 +10,19 @@ PoVP 0.6 Alpha combines deterministic policy checks, exact mathematical evidence
 
 **Zero custody · Model-agnostic · Blockchain optional**
 
+## Independent verification for AI decisions
+
+We separate decision generation from mathematical verification. Instead of asking an AI model to judge its own output, we check the submitted decision against explicit policies and supported mathematical evidence. Our goal is to make decision assurance a reusable infrastructure layer, from agent authorizations to constrained resource allocation.
+
 ## Our integration research
 
 We connected Gemini to our proprietary engine and recorded eight matching responses. Our private AgentKit bridge passed five decision checks and six persistence and restart checks.
 
 Explore our public verifier and reproduce selected decisions independently.
 
-## Would you let an AI agent spend 3,501 units?
+## Gemini: from model output to independent policy verification
+
+Our Gemini experiment illustrates the integration boundary: the model proposes, our verification layer checks. The deliberately small authorization example makes the result easy to inspect; it is not a benchmark of our engine's optimization capabilities.
 
 Gemini proposed 3,501 units against a budget of 10,000. The authorized amount was exactly 3,500. The proposal fits the budget and still fails the authorization check.
 
@@ -98,5 +104,9 @@ PoVP 0.6 Alpha is experimental. Private integration results are development resu
 ## Licensing and contact
 
 Original verifier code and tooling: [Apache-2.0](LICENSE). Original specification text: [CC BY 4.0](specification/LICENSE.md). Trademarks, third-party material and the proprietary engine are outside these grants. See [third-party notices](THIRD-PARTY-NOTICES.md).
+
+## Work with us
+
+We welcome pilot discussions with AI agent developers, DAOs and enterprises exploring independently verifiable policy checks and mathematical decision evidence. Tell us about your decision workflow and constraints.
 
 [veridagma.com](https://veridagma.com/) · [contact@veridagma.com](mailto:contact@veridagma.com)
