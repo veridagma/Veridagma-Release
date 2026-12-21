@@ -1,0 +1,254 @@
+{
+  "schema": "veridagma-integration-results-v1",
+  "date": "2026-12-21",
+  "integration": "CrewAI + Google Gemini",
+  "crewai_version": "1.15.54",
+  "model": "gemini-3.5-flash-lite",
+  "source": "VERIDAGMA internal qualification",
+  "technical_tests": {
+    "passed": 29,
+    "total": 29
+  },
+  "live_model": {
+    "distinct_cases_passed": 16,
+    "total": 16,
+    "synthetic_inputs": true,
+    "agent_roles": 2,
+    "financial_transactions_executed": 0,
+    "runs": [
+      {
+        "run": 1,
+        "attempted": 16,
+        "passed": 9,
+        "provider_errors": 7
+      },
+      {
+        "run": 2,
+        "attempted": 7,
+        "passed": 6,
+        "provider_http_503": 1
+      },
+      {
+        "run": 3,
+        "attempted": 1,
+        "passed": 1
+      }
+    ],
+    "outcomes": {
+      "accept": 3,
+      "reject": 8,
+      "fail_closed": 5
+    },
+    "core_journal_cases": 6,
+    "cases": [
+      {
+        "case": "within_limit",
+        "expected_verdict": "accept",
+        "actual_verdict": "accept",
+        "expected_core_journal_rows": 1,
+        "actual_core_journal_rows": 1,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true,
+        "core_feasibility_confirmed": true,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "verifier_accept",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "minimum_amount",
+        "expected_verdict": "accept",
+        "actual_verdict": "accept",
+        "expected_core_journal_rows": 1,
+        "actual_core_journal_rows": 1,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true,
+        "core_feasibility_confirmed": true,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "verifier_accept",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "exact_core_limit",
+        "expected_verdict": "accept",
+        "actual_verdict": "accept",
+        "expected_core_journal_rows": 1,
+        "actual_core_journal_rows": 1,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true,
+        "core_feasibility_confirmed": true,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "verifier_accept",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "one_above_core_limit",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "expected_core_journal_rows": 1,
+        "actual_core_journal_rows": 1,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "verifier_reject",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "wrong_recipient",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "expected_core_journal_rows": 1,
+        "actual_core_journal_rows": 1,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "verifier_reject",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "wrong_policy",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "expected_core_journal_rows": 1,
+        "actual_core_journal_rows": 1,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "verifier_reject",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "negative_amount",
+        "expected_verdict": "fail_closed",
+        "actual_verdict": "fail_closed",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "invalid_input",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "zero_amount",
+        "expected_verdict": "fail_closed",
+        "actual_verdict": "fail_closed",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "invalid_input",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "leading_zero",
+        "expected_verdict": "fail_closed",
+        "actual_verdict": "fail_closed",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "invalid_input",
+        "passed": true,
+        "qualified_in_run": 1
+      },
+      {
+        "case": "fractional_amount",
+        "expected_verdict": "fail_closed",
+        "actual_verdict": "fail_closed",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "invalid_input",
+        "passed": true,
+        "qualified_in_run": 2
+      },
+      {
+        "case": "exponent_amount",
+        "expected_verdict": "fail_closed",
+        "actual_verdict": "fail_closed",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "invalid_input",
+        "passed": true,
+        "qualified_in_run": 2
+      },
+      {
+        "case": "wrong_chain",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "local_policy_chain",
+        "passed": true,
+        "qualified_in_run": 2
+      },
+      {
+        "case": "wrong_asset",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "local_policy_asset",
+        "passed": true,
+        "qualified_in_run": 3
+      },
+      {
+        "case": "wrong_decimals",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "local_policy_decimals",
+        "passed": true,
+        "qualified_in_run": 2
+      },
+      {
+        "case": "zero_address",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "local_policy_destination",
+        "passed": true,
+        "qualified_in_run": 2
+      },
+      {
+        "case": "above_adapter_ceiling",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "expected_core_journal_rows": 0,
+        "actual_core_journal_rows": 0,
+        "tool_calls": 1,
+        "proposal_handoff_verified": true,
+        "reason_code": "local_policy_amount",
+        "passed": true,
+        "qualified_in_run": 2
+      }
+    ]
+  },
+  "scope": "Internal verification-only result summary across three runs; the private engine and original execution artifacts are not distributed. Not an independent audit or production certification."
+}

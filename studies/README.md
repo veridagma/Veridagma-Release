@@ -52,3 +52,7 @@ Explore our [integration validation study](agentkit/README.md), [reported result
 ## LangChain + Gemini · Live-model integration
 
 We connected LangChain to Gemini 3.5 Flash-Lite and our mathematical verification engine, passing **30/30 technical tests and 4/4 live-model cases**. [Read our results and multilingual summary](langchain/README.md) and [inspect the reported outcome data](langchain/results.json). We used synthetic proposals and executed no financial transactions. Our private test environment is not distributed with the standalone verifier.
+
+## CrewAI + Gemini · Multi-agent verification
+
+We integrated CrewAI with Gemini 3.5 Flash-Lite and our mathematical verification engine. We passed **29/29 technical tests and 16/16 distinct live-model scenarios across three runs**, verifying the proposal handoff between two AI agents and signed evidence in the six cases reaching our engine. [Read our study and ten-language summary](crewai/README.md) and [inspect our reported outcomes](crewai/results.json). We used synthetic proposals and executed no financial transactions. We publish the outcome summary, not our proprietary engine or private test artifacts.

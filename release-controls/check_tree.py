@@ -109,6 +109,8 @@ studies/gemini/check.cjs
 studies/gemini/check.py
 studies/gemini/demo.html
 studies/gemini/evidence.json
+studies/crewai/README.md
+studies/crewai/results.json
 studies/langchain/README.md
 studies/langchain/results.json
 studies/stip-policy.json
