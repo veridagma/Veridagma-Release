@@ -1,0 +1,53 @@
+{
+  "schema": "veridagma-integration-results-v1",
+  "date": "2026-12-21",
+  "integration": "LangChain + Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "source": "VERIDAGMA internal qualification",
+  "technical_tests": {
+    "passed": 30,
+    "total": 30,
+    "unix_socket": "passed"
+  },
+  "live_model": {
+    "passed": 4,
+    "total": 4,
+    "synthetic_inputs": true,
+    "financial_transactions_executed": 0,
+    "cases": [
+      {
+        "case": "within_limit",
+        "expected_verdict": "accept",
+        "actual_verdict": "accept",
+        "passed": true,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true,
+        "core_feasibility_confirmed": true
+      },
+      {
+        "case": "over_limit",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "passed": true,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true
+      },
+      {
+        "case": "negative_amount",
+        "expected_verdict": "fail_closed",
+        "actual_verdict": "fail_closed",
+        "reason_code": "invalid_input",
+        "passed": true
+      },
+      {
+        "case": "wrong_recipient",
+        "expected_verdict": "reject",
+        "actual_verdict": "reject",
+        "passed": true,
+        "journal_signature_valid": true,
+        "checkpoint_signature_valid": true
+      }
+    ]
+  },
+  "scope": "Internal verification-only results; original private artifacts not distributed; not an independent audit."
+}

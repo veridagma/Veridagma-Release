@@ -27,6 +27,7 @@ Our public verifier supports exact objectives, dual bounds, cuts, branch proofs 
 | Study | Results | Scope |
 | --- | --- | --- |
 | [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Our experimental integration; offline replay of four selected authorizations |
+| [LangChain + Gemini](studies/langchain/README.md) | 30/30 technical tests; 4/4 live-model cases | End-to-end verification with a live Gemini model, synthetic proposals and signed evidence |
 | [AgentKit](studies/agentkit/README.md) | Our private integration: 5/5 decision checks and 6/6 persistence checks | Verification-only; private bridge not distributed |
 | [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
 | [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
@@ -43,6 +44,8 @@ The last command also changes the claimed score and checks that the verifier rej
 ## Our integration research
 
 We connected Gemini to our proprietary engine and recorded eight matching responses. Our private AgentKit bridge passed five decision checks and six persistence and restart checks. In subsequent official SDK tests, we obtained matching decision outcomes for all four Gemini cases (4/4).
+
+We have also integrated LangChain with Gemini 3.5 Flash-Lite and our mathematical verification engine. On 21 December 2026, we passed 30/30 technical tests, including Unix-socket witness communication, and 4/4 cases using the live model. Our integration accepted a compliant proposal, rejected two noncompliant proposals and blocked an invalid input. We verified signed evidence and checkpoints without executing any financial transaction. [Explore our LangChain validation results](studies/langchain/README.md).
 
 Explore our public verifier and reproduce selected decisions independently.
 
@@ -107,7 +110,7 @@ The interface supports English, Español, Deutsch, Français, Português, Italia
 
 ## Scope and limitations
 
-PoVP 0.6 Alpha is experimental. Private integration results are development results, not an independent audit or evidence of a single combined SDK execution. Original private execution artifacts are not distributed. Verification is conditional on the supplied data, constraints, objective and trust anchors. It does not establish real-world data accuracy, policy fairness, legal compliance or the identity of a demo signer. Resource limits may reject valid evidence. Do not expose the CLI directly as a network service. External solver benchmarks are not claimed as performance measurements of this verifier.
+PoVP 0.6 Alpha is experimental. We report our integration validation within the tested scope; it is not an independent audit or production readiness certification. Our LangChain study documents a single end-to-end live-model integration; our earlier AgentKit and Gemini SDK tests are separate. Original private execution artifacts are not distributed. Verification is conditional on the supplied data, constraints, objective and trust anchors. It does not establish real-world data accuracy, policy fairness, legal compliance or the identity of a demo signer. Resource limits may reject valid evidence. Do not expose the CLI directly as a network service. External solver benchmarks are not claimed as performance measurements of this verifier.
 
 ## Licensing and contact
 
