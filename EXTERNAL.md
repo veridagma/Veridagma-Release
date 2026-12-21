@@ -1,6 +1,6 @@
 # Historical measurements with SCIP and VIPR
 
-Historical measurements on six public MIPLIB instances. SCIP generated exact proofs, VIPR completed and checked them, and SciPy/HiGHS supplied an independent numerical baseline. These are not measurements of the PoVP browser or proprietary optimizer. No private pipeline or proof archives are distributed.
+We explored exact proof generation and verification using six public MIPLIB instances. SCIP generated exact proofs, VIPR completed and checked them, and SciPy/HiGHS supplied an independent numerical baseline. These are not measurements of the PoVP browser or proprietary optimizer. No private pipeline or proof archives are distributed.
 
 | Instance | Exact objective | Raw bytes | Gzip bytes | VIPR seconds | Peak stage RAM (MiB) |
 |---|---:|---:|---:|---:|---:|
@@ -11,7 +11,7 @@ Historical measurements on six public MIPLIB instances. SCIP generated exact pro
 | p0282 | 258411 | 14048177 | 2202416 | 0.97108 | 46.87 |
 | p0548 | 8691 | 172215598 | 28664179 | 13.05709 | 314.82 |
 
-All six reported exact checks passed; all six altered proofs were rejected. Gzip round trips were hash checked. Peak RAM is the maximum of individual measured stages, not aggregate system memory.
+In our historical experiments, all six exact checks passed and all six altered proofs were rejected. Gzip round trips were hash checked. Peak RAM is the maximum of individual measured stages, not aggregate system memory.
 
 ## External dependency pruning
 

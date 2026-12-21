@@ -1,6 +1,6 @@
-# Reproduce the checks
+# Validate VERIDAGMA independently
 
-From the repository root on Linux, run these checks with the dependencies in the implementation READMEs installed.
+We provide reproducible integrity, mathematical, cryptographic and browser checks. Run them from the repository root on Linux with the dependencies in the implementation READMEs installed.
 
 ```sh
 sha256sum -c SHA256SUMS.txt

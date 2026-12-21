@@ -1,6 +1,6 @@
-# What the verifier exposes
+# Our public verifier · Capabilities and trust model
 
-The verifier publishes both the evidence format and the algorithms needed to check it. Anyone can inspect and reuse the covered code under its license. A compatible implementation can generate evidence using its own keys. Trust in a particular issuer requires separate, independently supplied public keys.
+We publish the evidence format and the verification algorithms so developers can independently check mathematical and cryptographic evidence. Anyone can inspect and reuse the covered code under its license. A compatible implementation can generate evidence using its own keys. Trust in a particular issuer requires separate, independently supplied public keys.
 
 | Public computation | What a reader can reproduce |
 | --- | --- |

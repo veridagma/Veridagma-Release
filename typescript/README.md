@@ -1,6 +1,6 @@
 # TypeScript verifier 0.6 Alpha
 
-Experimental release; see [root README](../README.md). Node 22+; no npm runtime dependencies. Prebuilt dist included. Release validation target: Node 22.24.0 or a newer patched 22.x release. See [validation notes](../VALIDATION.md).
+Our standalone TypeScript verifier brings exact PoVP v2 verification to Node and offline browsers. Alpha release; see [root README](../README.md). Node 22+; no npm runtime dependencies. Prebuilt dist included. Release validation target: Node 22.24.0 or a newer patched 22.x release. See [validation notes](../VALIDATION.md).
 
 ```sh
 npm test

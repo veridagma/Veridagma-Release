@@ -1,6 +1,6 @@
-# Measure the offline verifier
+# Benchmark our offline verifier
 
-From the repository root, run the following command with Node 22 or later.
+Measure verification performance on your own hardware using our bundled examples. From the repository root, run the following command with Node 22 or later.
 
 ```sh
 node --version
