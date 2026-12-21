@@ -2,11 +2,19 @@
 
 **Verify before you execute.**
 
-Independent mathematical decision verification for AI agents, DAOs and enterprises. PoVP 0.6 Alpha is an experimental verifier, not a transaction executor or a production security certification.
+AI proposes. VERIDAGMA verifies.
 
-## Private integration validation
+We are building an independent mathematical and cryptographic decision verification layer for AI agents, DAOs and enterprises.
 
-Project development records document live Gemini responses connected to the proprietary VERIDAGMA engine (eight recorded responses matched) and separate AgentKit bridge tests against the engine (5/5 decision checks and 6/6 persistence/restart checks). These are private test results reported by the project, not an independent audit or a claim of a single combined SDK execution. The public studies reproduce selected decision checks without distributing the engine or private bridge. No payments were authorized or executed by VERIDAGMA.
+PoVP 0.6 Alpha combines deterministic policy checks, exact mathematical evidence and cryptographic verification in standalone Python and TypeScript verifiers.
+
+**Zero custody · Model-agnostic · Blockchain optional**
+
+## Our integration research
+
+We connected Gemini to our proprietary engine and recorded eight matching responses. Our private AgentKit bridge passed five decision checks and six persistence and restart checks.
+
+Explore our public verifier and reproduce selected decisions independently.
 
 ## Would you let an AI agent spend 3,501 units?
 
@@ -33,8 +41,8 @@ An optimal score says nothing about who signed the evidence. Check the context i
 
 | Study | Results | Scope |
 | --- | --- | --- |
-| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Private model integration reported; public replay of four selected authorizations with unsigned checks |
-| [AgentKit](studies/agentkit/README.md) | Private integration tested: 5/5 decision checks and 6/6 persistence checks (project records) | Verification-only; private bridge not distributed |
+| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Our experimental integration; offline replay of four selected authorizations |
+| [AgentKit](studies/agentkit/README.md) | Our private integration: 5/5 decision checks and 6/6 persistence checks | Verification-only; private bridge not distributed |
 | [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
 | [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
 
@@ -85,7 +93,7 @@ The interface supports English, Español, Deutsch, Français, Português, Italia
 
 ## Scope and limitations
 
-Verification is conditional on the supplied data, constraints, objective and trust anchors. It does not establish real-world data accuracy, policy fairness, legal compliance or the identity of a demo signer. Resource limits may reject valid evidence. Do not expose the CLI directly as a network service. External solver benchmarks are not claimed as performance measurements of this verifier.
+PoVP 0.6 Alpha is experimental. Private integration results are development results, not an independent audit or evidence of a single combined SDK execution. Original private execution artifacts are not distributed. Verification is conditional on the supplied data, constraints, objective and trust anchors. It does not establish real-world data accuracy, policy fairness, legal compliance or the identity of a demo signer. Resource limits may reject valid evidence. Do not expose the CLI directly as a network service. External solver benchmarks are not claimed as performance measurements of this verifier.
 
 ## Licensing and contact
 

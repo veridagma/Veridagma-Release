@@ -1,4 +1,6 @@
-# Studies and integration validation
+# Our studies · Mathematical verification in practice
+
+We apply VERIDAGMA to agent decisions and public allocation data. Explore our reproducible examples of policy compliance, exact optimality and arithmetic reconciliation.
 
 Run from the repository root with Python 3.11+ and Node 22+. All four commands work offline. The first pair replays the [Gemini allocation study](gemini/README.md). The second pair checks the public data below. The Python check uses the standard library and the bundled verifier. Node reads the same unsigned report and tests a deliberately altered score.
 
@@ -45,4 +47,4 @@ This is an arithmetic reconciliation. It does not replay the bidding rounds or c
 
 ## AgentKit · Verification-only integration
 
-Read the [integration validation study](agentkit/README.md), [reported results](agentkit/historical-results.json) and [multilingual summary](agentkit/SUMMARY.i18n.md). This report is separate from the three offline reproducible studies above. No proprietary engine or private bridge is distributed.
+Explore our [integration validation study](agentkit/README.md), [reported results](agentkit/historical-results.json) and [multilingual summary](agentkit/SUMMARY.i18n.md). This report is separate from the three offline reproducible studies above. No proprietary engine or private bridge is distributed.

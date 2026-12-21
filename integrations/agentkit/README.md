@@ -2,9 +2,9 @@
 
 ## Integration status
 
-The private integration was tested successfully according to project test records (five decision checks and six persistence/restart checks). Those records are not included here and this repository does not independently reproduce that integration. The public AgentKit action provider is not yet released.
+We successfully tested our private integration, passing five decision checks and six persistence and restart checks. Explore our [integration study](../../studies/agentkit/README.md). Our public action provider is a separate development milestone and is not yet released. The private integration is not independently reproduced here.
 
-The intended public integration is verification-only: an agent supplies an existing PoVP certificate and independently obtained trust references to the standalone verifier. It receives a verification result, not permission to execute a transaction. No wallet, custody, transaction signing or payment execution is required by the verifier.
+We are designing the public integration for verification only: an agent supplies an existing PoVP certificate and independently obtained trust references to the standalone verifier. It receives a verification result, not permission to execute a transaction. No wallet, custody, transaction signing or payment execution is required by the verifier.
 
 See the [public verification specification](../../specification/README.md) and [reproduction instructions](../../README.md). A successful private verification is not proof of current validity or authorization. The private implementation and its source are outside the scope of this repository.
 

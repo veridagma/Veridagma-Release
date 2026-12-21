@@ -4,7 +4,7 @@ Open [demo.html](demo.html) locally after extracting the archive. Choose English
 
 ## Original private integration
 
-Project development records report a live Gemini integration with the proprietary VERIDAGMA engine and exact agreement for eight recorded model responses. The four adjudicated cases below are the publicly reproducible subset; eight matching responses do not mean eight certified decisions. The offline demonstration was prepared after the experiment. Original private execution logs and signed certificates are not distributed, so the public replay does not independently establish the live connection.
+We connected Gemini to our proprietary VERIDAGMA engine and recorded exact agreement for eight model responses. The four adjudicated cases below are the publicly reproducible subset; eight matching responses do not mean eight certified decisions. We prepared the offline demonstration after our live experiment. Original private execution logs and signed certificates are not distributed, so the public replay does not independently establish the live connection.
 
 ## Recorded decisions
 

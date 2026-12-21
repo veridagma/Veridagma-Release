@@ -1,25 +1,25 @@
-# AgentKit — study summary
+# AgentKit — our integration research
 
 ## English
-Private integration test records report five successful checks. VERIDAGMA verifies and certifies decisions; it does not authorize or execute payments. Independent reproduction remains pending. Proprietary implementation is excluded.
+We passed five decision checks and six persistence and restart checks in our private integration. VERIDAGMA verifies decisions without authorizing or executing payments. Our public verifier runs independently; the private integration is not reproduced here.
 
 ## Español
-Los registros de pruebas de integración privada documentan cinco comprobaciones superadas. VERIDAGMA verifica y certifica decisiones; no autoriza ni ejecuta pagos. La reproducción independiente está pendiente. Se excluye la implementación propietaria.
+Hemos superado cinco comprobaciones de decisiones y seis pruebas de persistencia y reinicio en nuestra integración privada. VERIDAGMA verifica decisiones sin autorizar ni ejecutar pagos. Nuestro verificador público funciona de forma independiente; la integración privada no se reproduce aquí.
 
 ## Deutsch
-Testberichte zur privaten Integration dokumentieren fünf erfolgreiche Prüfungen. VERIDAGMA verifiziert und zertifiziert Entscheidungen; es autorisiert oder tätigt keine Zahlungen. Die unabhängige Reproduktion steht noch aus. Die proprietäre Implementierung ist ausgeschlossen.
+In unserer privaten Integration haben wir fünf Entscheidungsprüfungen und sechs Persistenz- und Neustarttests bestanden. VERIDAGMA prüft Entscheidungen, ohne Zahlungen zu autorisieren oder auszuführen. Unser öffentlicher Verifizierer arbeitet unabhängig; die private Integration wird hier nicht reproduziert.
 
 ## Français
-Les rapports de tests d’intégration privée décrivent cinq contrôles réussis. VERIDAGMA vérifie et certifie les décisions, sans autoriser ni exécuter de paiements. La reproduction indépendante reste à effectuer. L’implémentation propriétaire est exclue.
+Nous avons réussi cinq contrôles de décisions et six tests de persistance et de redémarrage dans notre intégration privée. VERIDAGMA vérifie les décisions sans autoriser ni exécuter de paiements. Notre vérificateur public fonctionne indépendamment ; l’intégration privée n’est pas reproduite ici.
 
 ## Português
-Os relatórios de testes de integração privada descrevem cinco verificações bem-sucedidas. VERIDAGMA verifica e certifica decisões, sem autorizar nem executar pagamentos. A reprodução independente está pendente. A implementação proprietária está excluída.
+Superámos cinco verificações de decisões e seis testes de persistência e reinício na nossa integração privada. VERIDAGMA verifica decisões sem autorizar nem executar pagamentos. O nosso verificador público funciona de forma independente; a integração privada não é reproduzida aqui.
 
 ## Italiano
-I rapporti dei test di integrazione privata descrivono cinque verifiche superate. VERIDAGMA verifica e certifica le decisioni, senza autorizzare né eseguire pagamenti. La riproduzione indipendente è ancora da effettuare. L’implementazione proprietaria è esclusa.
+Abbiamo superato cinque verifiche decisionali e sei test di persistenza e riavvio nella nostra integrazione privata. VERIDAGMA verifica le decisioni senza autorizzare né eseguire pagamenti. Il nostro verificatore pubblico funziona indipendentemente; l’integrazione privata non viene riprodotta qui.
 
 ## 中文
-私有集成测试报告记录了五项通过的检查。VERIDAGMA 验证并认证决策，不授权或执行付款。独立复现尚未完成。不包含专有实现。
+我们的私有集成通过了五项决策检查和六项持久化及重启测试。VERIDAGMA 验证决策，不授权或执行付款。我们的公开验证器可独立运行；此处不复现私有集成。
 
 ## 日本語
-非公開の統合テストの報告では、5件の検証に成功したと記録されています。VERIDAGMA は意思決定を検証・認証しますが、支払いの承認や実行は行いません。独立した再現検証は未完了です。独自の実装は含まれていません。
+私たちは非公開の統合環境で、5件の意思決定検証と6件の永続化・再起動テストに成功しました。VERIDAGMA は支払いを承認・実行せず、意思決定を検証します。公開検証器は独立して動作し、非公開の統合はここでは再現しません。
