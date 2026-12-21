@@ -14,6 +14,32 @@ PoVP 0.6 Alpha combines deterministic policy checks, exact mathematical evidence
 
 We separate decision generation from mathematical verification. Instead of asking an AI model to judge its own output, we check the submitted decision against explicit policies and supported mathematical evidence. Our goal is to make decision assurance a reusable infrastructure layer, from agent authorizations to constrained resource allocation.
 
+## What we bring to your decision workflow
+
+- **AI agents:** check proposed actions against explicit authorization and policy constraints before execution.
+- **DAOs and grants:** verify allocation feasibility and supported optimality claims against formal budgets and objectives.
+- **Enterprises:** inspect mathematical evidence independently of the system that produced the decision, supporting auditable workflows.
+
+Our public verifier supports exact objectives, dual bounds, cuts, branch proofs and selected discrete optimization models. We combine mathematical evidence with cryptographic verification without taking custody or executing transactions.
+
+## Our results · From AI decisions to large-scale allocations
+
+| Study | Results | Scope |
+| --- | --- | --- |
+| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Our experimental integration; offline replay of four selected authorizations |
+| [AgentKit](studies/agentkit/README.md) | Our private integration: 5/5 decision checks and 6/6 persistence checks | Verification-only; private bridge not distributed |
+| [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
+| [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
+
+```sh
+python -B studies/gemini/check.py
+node studies/gemini/check.cjs
+python -B studies/check.py
+node studies/check.mjs
+```
+
+The last command also changes the claimed score and checks that the verifier rejects it. [Inspect the public algorithms and limits](SCOPE.md).
+
 ## Our integration research
 
 We connected Gemini to our proprietary engine and recorded eight matching responses. Our private AgentKit bridge passed five decision checks and six persistence and restart checks.
@@ -42,24 +68,6 @@ Select **dual** and run the bundled example. Then try **feasible**. Both use a f
 | Fund none | 0 | 1 | 1 | **FEASIBLE** |
 
 An optimal score says nothing about who signed the evidence. Check the context indicator separately. The examples use demonstration keys or unsigned reports.
-
-## Check public data
-
-| Study | Results | Scope |
-| --- | --- | --- |
-| [Gemini](studies/gemini/README.md) | 1 acceptance and 3 rejections | Our experimental integration; offline replay of four selected authorizations |
-| [AgentKit](studies/agentkit/README.md) | Our private integration: 5/5 decision checks and 6/6 persistence checks | Verification-only; private bridge not distributed |
-| [Arbitrum STIP](studies/README.md) | 54 of 57 proposals within 50 million ARB | Hypothetical full funding with an exact proof of optimality |
-| [FCC Auction 107](studies/README.md) | 5,684 licenses and $81,114,481,921 net | Reconciliation of published license prices |
-
-```sh
-python -B studies/gemini/check.py
-node studies/gemini/check.cjs
-python -B studies/check.py
-node studies/check.mjs
-```
-
-The last command also changes the claimed score and checks that the verifier rejects it. [Inspect the public algorithms and limits](SCOPE.md).
 
 ## What it verifies
 

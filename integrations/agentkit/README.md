@@ -9,22 +9,22 @@ We are designing the public integration for verification only: an agent supplies
 See the [public verification specification](../../specification/README.md) and [reproduction instructions](../../README.md). A successful private verification is not proof of current validity or authorization. The private implementation and its source are outside the scope of this repository.
 
 ## ES
-Integración prevista exclusivamente para verificar certificados. El proveedor de acciones público aún no está disponible. No autoriza ni ejecuta pagos.
+Hemos probado nuestra integración privada: cinco comprobaciones de decisiones y seis de persistencia y reinicio superadas. Nuestro proveedor de acciones público aún no está disponible. No autorizamos ni ejecutamos pagos.
 
 ## DE
-Die geplante Integration dient ausschließlich der Zertifikatsprüfung. Der öffentliche Action Provider ist noch nicht verfügbar. Keine Zahlungsfreigabe oder Ausführung.
+Wir haben unsere private Integration erfolgreich getestet: fünf Entscheidungsprüfungen und sechs Persistenz- und Neustartprüfungen. Unser öffentlicher Action Provider ist noch nicht verfügbar. Wir autorisieren oder tätigen keine Zahlungen.
 
 ## FR
-Intégration prévue uniquement pour vérifier les certificats. Le fournisseur d’actions public n’est pas encore disponible. Aucun paiement autorisé ou exécuté.
+Nous avons testé notre intégration privée avec succès : cinq contrôles de décisions et six contrôles de persistance et de redémarrage. Notre fournisseur d’actions public n’est pas encore disponible. Nous n’autorisons ni n’exécutons de paiements.
 
 ## PT
-Integração prevista exclusivamente para verificar certificados. O provedor público de ações ainda não está disponível. Não autoriza nem executa pagamentos.
+Testámos a nossa integração privada com sucesso: cinco verificações de decisões e seis de persistência e reinício. O nosso provedor público de ações ainda não está disponível. Não autorizamos nem executamos pagamentos.
 
 ## IT
-Integrazione prevista esclusivamente per verificare certificati. Il provider pubblico di azioni non è ancora disponibile. Non autorizza né esegue pagamenti.
+Abbiamo testato con successo la nostra integrazione privata: cinque verifiche delle decisioni e sei di persistenza e riavvio. Il nostro provider pubblico di azioni non è ancora disponibile. Non autorizziamo né eseguiamo pagamenti.
 
 ## ZH
-计划中的集成仅用于证书验证。公开的操作提供程序尚未发布。不授权或执行付款。
+我们已成功测试私有集成，通过五项决策检查和六项持久化及重启检查。我们的公开操作提供程序尚未发布。我们不授权或执行付款。
 
 ## JA
-予定されている統合は証明書の検証専用です。公開アクションプロバイダーは未提供です。支払いの承認や実行は行いません。
+私たちは非公開の統合をテストし、5件の意思決定検査と6件の永続化・再起動検査に合格しました。公開アクションプロバイダーはまだ提供していません。支払いの承認や実行は行いません。
