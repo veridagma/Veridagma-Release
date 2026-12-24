@@ -1,0 +1,8 @@
+test_correct (__main__.Test.test_correct) ... ok
+test_tampering (__main__.Test.test_tampering) ... ok
+test_valid_signature_false_optimum (__main__.Test.test_valid_signature_false_optimum) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.256s
+
+OK
