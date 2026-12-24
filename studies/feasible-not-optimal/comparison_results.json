@@ -1,0 +1,36 @@
+{
+  "reference_feasible": 6,
+  "strict_counterexamples": 60,
+  "models": [
+    {
+      "model": "128-control",
+      "reference_score": 8996,
+      "strict_counterexamples": 10
+    },
+    {
+      "model": "128-cross_stress",
+      "reference_score": 4748,
+      "strict_counterexamples": 10
+    },
+    {
+      "model": "512-control",
+      "reference_score": 54931,
+      "strict_counterexamples": 10
+    },
+    {
+      "model": "1024-control",
+      "reference_score": 83726,
+      "strict_counterexamples": 10
+    },
+    {
+      "model": "5684-control",
+      "reference_score": 95744,
+      "strict_counterexamples": 10
+    },
+    {
+      "model": "5684-cross_stress",
+      "reference_score": 91022,
+      "strict_counterexamples": 10
+    }
+  ]
+}
