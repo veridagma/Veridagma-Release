@@ -1,0 +1,9 @@
+{
+  "feasible_combinations": 15625,
+  "exact_robust_optimum": 555,
+  "exact_nominal_optimum": 855,
+  "nominal_worst_case": 315,
+  "robust_worst_case": 555,
+  "same_cost": true,
+  "signature_valid": true
+}
