@@ -1,0 +1,366 @@
+{
+  "record": {
+    "model": {
+      "items": [
+        {
+          "id": "g1-A",
+          "group": "g1",
+          "cost": 4,
+          "scores": [
+            130,
+            40,
+            45
+          ]
+        },
+        {
+          "id": "g1-B",
+          "group": "g1",
+          "cost": 4,
+          "scores": [
+            100,
+            90,
+            35
+          ]
+        },
+        {
+          "id": "g1-C",
+          "group": "g1",
+          "cost": 4,
+          "scores": [
+            80,
+            80,
+            80
+          ]
+        },
+        {
+          "id": "g1-D",
+          "group": "g1",
+          "cost": 4,
+          "scores": [
+            70,
+            95,
+            65
+          ]
+        },
+        {
+          "id": "g2-A",
+          "group": "g2",
+          "cost": 4,
+          "scores": [
+            135,
+            45,
+            50
+          ]
+        },
+        {
+          "id": "g2-B",
+          "group": "g2",
+          "cost": 4,
+          "scores": [
+            105,
+            95,
+            40
+          ]
+        },
+        {
+          "id": "g2-C",
+          "group": "g2",
+          "cost": 4,
+          "scores": [
+            85,
+            85,
+            85
+          ]
+        },
+        {
+          "id": "g2-D",
+          "group": "g2",
+          "cost": 4,
+          "scores": [
+            75,
+            100,
+            70
+          ]
+        },
+        {
+          "id": "g3-A",
+          "group": "g3",
+          "cost": 4,
+          "scores": [
+            140,
+            50,
+            55
+          ]
+        },
+        {
+          "id": "g3-B",
+          "group": "g3",
+          "cost": 4,
+          "scores": [
+            110,
+            100,
+            45
+          ]
+        },
+        {
+          "id": "g3-C",
+          "group": "g3",
+          "cost": 4,
+          "scores": [
+            90,
+            90,
+            90
+          ]
+        },
+        {
+          "id": "g3-D",
+          "group": "g3",
+          "cost": 4,
+          "scores": [
+            80,
+            105,
+            75
+          ]
+        },
+        {
+          "id": "g4-A",
+          "group": "g4",
+          "cost": 4,
+          "scores": [
+            145,
+            55,
+            60
+          ]
+        },
+        {
+          "id": "g4-B",
+          "group": "g4",
+          "cost": 4,
+          "scores": [
+            115,
+            105,
+            50
+          ]
+        },
+        {
+          "id": "g4-C",
+          "group": "g4",
+          "cost": 4,
+          "scores": [
+            95,
+            95,
+            95
+          ]
+        },
+        {
+          "id": "g4-D",
+          "group": "g4",
+          "cost": 4,
+          "scores": [
+            85,
+            110,
+            80
+          ]
+        },
+        {
+          "id": "g5-A",
+          "group": "g5",
+          "cost": 4,
+          "scores": [
+            150,
+            60,
+            65
+          ]
+        },
+        {
+          "id": "g5-B",
+          "group": "g5",
+          "cost": 4,
+          "scores": [
+            120,
+            110,
+            55
+          ]
+        },
+        {
+          "id": "g5-C",
+          "group": "g5",
+          "cost": 4,
+          "scores": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "g5-D",
+          "group": "g5",
+          "cost": 4,
+          "scores": [
+            90,
+            115,
+            85
+          ]
+        },
+        {
+          "id": "g6-A",
+          "group": "g6",
+          "cost": 4,
+          "scores": [
+            155,
+            65,
+            70
+          ]
+        },
+        {
+          "id": "g6-B",
+          "group": "g6",
+          "cost": 4,
+          "scores": [
+            125,
+            115,
+            60
+          ]
+        },
+        {
+          "id": "g6-C",
+          "group": "g6",
+          "cost": 4,
+          "scores": [
+            105,
+            105,
+            105
+          ]
+        },
+        {
+          "id": "g6-D",
+          "group": "g6",
+          "cost": 4,
+          "scores": [
+            95,
+            120,
+            90
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "g1",
+          "items": [
+            "g1-A",
+            "g1-B",
+            "g1-C",
+            "g1-D"
+          ],
+          "limit": 1
+        },
+        {
+          "id": "g2",
+          "items": [
+            "g2-A",
+            "g2-B",
+            "g2-C",
+            "g2-D"
+          ],
+          "limit": 1
+        },
+        {
+          "id": "g3",
+          "items": [
+            "g3-A",
+            "g3-B",
+            "g3-C",
+            "g3-D"
+          ],
+          "limit": 1
+        },
+        {
+          "id": "g4",
+          "items": [
+            "g4-A",
+            "g4-B",
+            "g4-C",
+            "g4-D"
+          ],
+          "limit": 1
+        },
+        {
+          "id": "g5",
+          "items": [
+            "g5-A",
+            "g5-B",
+            "g5-C",
+            "g5-D"
+          ],
+          "limit": 1
+        },
+        {
+          "id": "g6",
+          "items": [
+            "g6-A",
+            "g6-B",
+            "g6-C",
+            "g6-D"
+          ],
+          "limit": 1
+        }
+      ],
+      "budget": 24,
+      "max_selected": 6,
+      "scenarios": [
+        "nominal",
+        "stress-1",
+        "stress-2"
+      ],
+      "objective": "maximize minimum scenario score"
+    },
+    "nominal": {
+      "selected": [
+        "g1-A",
+        "g2-A",
+        "g3-A",
+        "g4-A",
+        "g5-A",
+        "g6-A"
+      ],
+      "scenario_totals": [
+        855,
+        315,
+        345
+      ],
+      "worst_case": 315,
+      "cost": 24
+    },
+    "robust": {
+      "selected": [
+        "g1-C",
+        "g2-C",
+        "g3-C",
+        "g4-C",
+        "g5-C",
+        "g6-C"
+      ],
+      "scenario_totals": [
+        555,
+        555,
+        555
+      ],
+      "worst_case": 555,
+      "cost": 24
+    },
+    "lab_observations": {
+      "nominal_signature_valid": true,
+      "nominal_feasibility_accepted": true,
+      "veridagma_nominal_rejected": true,
+      "veridagma_robust_accepted": true,
+      "reason": "False bounds",
+      "highs": {
+        "status": 0,
+        "reported_optimal": true,
+        "incumbent": 555
+      }
+    }
+  },
+  "lab_public_key": "5a126ec69a23ee05507d97659902c460cd91225c93b7f18ef8f2d313b02e4590",
+  "lab_signature": "e6aafcb83db383e738c5e19c6b61abe4ca6f02d9bae1a4ab2e9c382615409accb12a845351be951bc24fe99d564857d370204bde00b25faa6515ad76724f0304"
+}
