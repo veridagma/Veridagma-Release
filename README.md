@@ -38,6 +38,12 @@ node studies/check.mjs
 
 The Node command also changes the claimed score and checks that our verifier rejects it. [Inspect our public algorithms and limits](SCOPE.md).
 
+### Feasible is not optimal
+
+We verified a synthetic 24-variable, three-scenario example: both allocations cost 24 units, but the robust optimum scores 555 in the worst case instead of 315 (+76.19%). We also tested 60 deliberately inferior feasible proposals across six models of up to 5,684 variables. Our private laboratory guard rejected all false optimality claims and accepted six optimal controls. Our companion public checker independently proves all 60 strict counterexamples; it does not reproduce the private guard runtime. HiGHS found the same optima when resolving the models.
+
+[Reproduce our mathematical evidence and inspect the scope](studies/feasible-not-optimal/README.md).
+
 ## AI agent guardrails
 
 We separate decision generation from mathematical verification. Instead of asking an AI model to judge its own output, we check the submitted proposal against explicit policies and supported mathematical evidence before it reaches execution.
